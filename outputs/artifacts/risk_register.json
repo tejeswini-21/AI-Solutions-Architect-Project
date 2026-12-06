@@ -1,0 +1,177 @@
+{
+  "total_risks": 10,
+  "by_severity": {
+    "High": 8,
+    "Critical": 2
+  },
+  "risk_matrix_5x5": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "csv_path": "C:\\Users\\ramin\\Desktop\\Renewable Energy Consumption Prediction\\outputs\\risk_register.csv",
+  "risks": [
+    {
+      "risk_id": "RSK-01",
+      "risk_category": "Algorithmic Bias & Fairness",
+      "risk_description": "Baseline model exhibits a 0.615 fairness gap across sensitive/regional groups due to regional proxy clustering (reduced to 0.470 post-mitigation).",
+      "likelihood": 4,
+      "impact": 4,
+      "mitigation": "Deploy Sample Reweighting + Sensitive/Proxy Feature Removal model; monitor Demographic Parity and Equal Opportunity quarterly.",
+      "responsible_owner": "Responsible AI Officer",
+      "monitoring_frequency": "Monthly",
+      "current_status": "Open \u2014 Escalated",
+      "risk_score": 16,
+      "severity": "Critical"
+    },
+    {
+      "risk_id": "RSK-02",
+      "risk_category": "Proxy Discrimination",
+      "risk_description": "Site location category and facility vintage correlate strongly with region and preferred_language (Cramer's V proxy leakage).",
+      "likelihood": 4,
+      "impact": 4,
+      "mitigation": "Exclude region, preferred_language, and site_location_category from production inference; separate predictive load scoring from retrofit allocation.",
+      "responsible_owner": "ML Engineering Lead",
+      "monitoring_frequency": "Quarterly",
+      "current_status": "Controls Implemented",
+      "risk_score": 16,
+      "severity": "Critical"
+    },
+    {
+      "risk_id": "RSK-03",
+      "risk_category": "Data Privacy & PII Exposure",
+      "risk_description": "Raw operator logs contain synthetic PII (names, emails, +91 phones); 71 quasi-identifier cells have k < 10 (5 active privacy risks).",
+      "likelihood": 3,
+      "impact": 4,
+      "mitigation": "Enforce Presidio + custom Indian PII redaction before persistence; suppress k<10 demographic cells in audit exports.",
+      "responsible_owner": "Data Protection Officer",
+      "monitoring_frequency": "Monthly",
+      "current_status": "Partially Mitigated",
+      "risk_score": 12,
+      "severity": "High"
+    },
+    {
+      "risk_id": "RSK-04",
+      "risk_category": "Data Quality & Unit Mismatch",
+      "risk_description": "Raw telemetry included 56,769 MWh/kWh mixed rows, 4,800 duplicates, and 34,530 missing diesel logs.",
+      "likelihood": 4,
+      "impact": 3,
+      "mitigation": "Mandate automated 8-step preprocessing validation gate and quarantine records failing meter reconciliation.",
+      "responsible_owner": "Site Operations Manager",
+      "monitoring_frequency": "Daily (Ingestion)",
+      "current_status": "Controls Implemented",
+      "risk_score": 12,
+      "severity": "High"
+    },
+    {
+      "risk_id": "RSK-05",
+      "risk_category": "Physical Bound & Input Validation",
+      "risk_description": "Red-team suite detected 4 edge-case failures including unguarded negative/impossible operational_hours (>744) and >100% renewable inputs.",
+      "likelihood": 3,
+      "impact": 4,
+      "mitigation": "Enforce strict Pydantic/schema bounds (0<=hours<=744, 0<=RE%<=100, meter>=0) before model inference.",
+      "responsible_owner": "ML Engineering Lead",
+      "monitoring_frequency": "Per Release",
+      "current_status": "Open \u2014 Action Assigned",
+      "risk_score": 12,
+      "severity": "High"
+    },
+    {
+      "risk_id": "RSK-06",
+      "risk_category": "Sustainability & BRSR Traceability",
+      "risk_description": "222,382 raw records carried outdated 2022-2024 emission factors prior to CEA 2025 normalization.",
+      "likelihood": 3,
+      "impact": 4,
+      "mitigation": "Version-lock CEA grid emission factors and maintain immutable lineage between raw meters and BRSR Principle 6 disclosures.",
+      "responsible_owner": "Compliance Manager",
+      "monitoring_frequency": "Quarterly",
+      "current_status": "Controls Implemented",
+      "risk_score": 12,
+      "severity": "High"
+    },
+    {
+      "risk_id": "RSK-07",
+      "risk_category": "Unauthorized Access & Misuse",
+      "risk_description": "Risk of non-authorized users triggering model retraining, overriding fairness thresholds, or accessing demographic audit slices.",
+      "likelihood": 2,
+      "impact": 5,
+      "mitigation": "Enforce 5-role RBAC across API endpoints with persistent SQLite access audit logging and production OAuth2/JWT binding.",
+      "responsible_owner": "Security Lead",
+      "monitoring_frequency": "Continuous",
+      "current_status": "Controls Implemented",
+      "risk_score": 10,
+      "severity": "High"
+    },
+    {
+      "risk_id": "RSK-08",
+      "risk_category": "Adversarial Evasion & Data Poisoning",
+      "risk_description": "Under-reporting operational hours or tampering with lagged monthly baselines can shift High-consumption predictions.",
+      "likelihood": 3,
+      "impact": 4,
+      "mitigation": "Cross-validate SCADA meter pulses against utility billing baselines and lock historical lag tables.",
+      "responsible_owner": "Security Lead",
+      "monitoring_frequency": "Monthly",
+      "current_status": "Open \u2014 Monitoring",
+      "risk_score": 12,
+      "severity": "High"
+    },
+    {
+      "risk_id": "RSK-09",
+      "risk_category": "Concept & Seasonal Distribution Drift",
+      "risk_description": "Extreme Madhya Pradesh summer peak cooling or tariff changes can shift load distributions relative to 2025 training months.",
+      "likelihood": 4,
+      "impact": 3,
+      "mitigation": "Run monthly Population Stability Index (PSI) and calibration Brier-score checks; trigger re-audit if accuracy drops >2%.",
+      "responsible_owner": "ML Engineering Lead",
+      "monitoring_frequency": "Monthly",
+      "current_status": "Monitoring Active",
+      "risk_score": 12,
+      "severity": "High"
+    },
+    {
+      "risk_id": "RSK-10",
+      "risk_category": "Over-Reliance / Lack of Human Oversight",
+      "risk_description": "Automated classification of a site as High consumption could trigger site penalties without verifying underlying meter faults.",
+      "likelihood": 3,
+      "impact": 4,
+      "mitigation": "Mandate human-in-the-loop verification via plain-language decision review before any site intervention.",
+      "responsible_owner": "Responsible AI Officer",
+      "monitoring_frequency": "Quarterly",
+      "current_status": "Policy Mandated",
+      "risk_score": 12,
+      "severity": "High"
+    }
+  ]
+}

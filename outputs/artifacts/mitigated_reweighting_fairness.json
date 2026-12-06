@@ -1,0 +1,2028 @@
+{
+  "prefix": "mitigated_reweighting",
+  "overall_selection_rate": 0.3752,
+  "overall_positive_rate": 0.3486,
+  "overall_brier_score": 0.0537,
+  "largest_fairness_gap": 0.5276,
+  "largest_fairness_gap_detail": {
+    "attribute": "region",
+    "metric": "demographic_parity_difference",
+    "value": 0.5276
+  },
+  "attributes": {
+    "gender": {
+      "attribute": "gender",
+      "summary": {
+        "demographic_parity_difference": 0.0045,
+        "demographic_parity_ratio": 0.988,
+        "equal_opportunity_difference": 0.0115,
+        "equalized_odds_difference": 0.0115,
+        "brier_score_gap": 0.0015,
+        "max_brier_score": 0.055
+      },
+      "groups": [
+        {
+          "group": "Female",
+          "sample_size": 31024,
+          "positive_base_rate": 0.3482,
+          "selection_rate": 0.377,
+          "tpr": 0.9312,
+          "fpr": 0.0809,
+          "fnr": 0.0688,
+          "precision": 0.8602,
+          "recall": 0.9312,
+          "brier_score": 0.0535,
+          "mean_predicted_prob": 0.3607,
+          "observed_outcome_rate": 0.3482
+        },
+        {
+          "group": "Male",
+          "sample_size": 65872,
+          "positive_base_rate": 0.3485,
+          "selection_rate": 0.3746,
+          "tpr": 0.9273,
+          "fpr": 0.0788,
+          "fnr": 0.0727,
+          "precision": 0.8629,
+          "recall": 0.9273,
+          "brier_score": 0.0537,
+          "mean_predicted_prob": 0.3591,
+          "observed_outcome_rate": 0.3485
+        },
+        {
+          "group": "Non-Binary",
+          "sample_size": 3034,
+          "positive_base_rate": 0.353,
+          "selection_rate": 0.3724,
+          "tpr": 0.9197,
+          "fpr": 0.0739,
+          "fnr": 0.0803,
+          "precision": 0.8717,
+          "recall": 0.9197,
+          "brier_score": 0.055,
+          "mean_predicted_prob": 0.3616,
+          "observed_outcome_rate": 0.353
+        }
+      ],
+      "calibration_curves": {
+        "Female": [
+          {
+            "predicted_prob": 0.0058,
+            "observed_rate": 0.0009
+          },
+          {
+            "predicted_prob": 0.1873,
+            "observed_rate": 0.056
+          },
+          {
+            "predicted_prob": 0.3133,
+            "observed_rate": 0.1842
+          },
+          {
+            "predicted_prob": 0.4363,
+            "observed_rate": 0.4115
+          },
+          {
+            "predicted_prob": 0.5639,
+            "observed_rate": 0.523
+          },
+          {
+            "predicted_prob": 0.6885,
+            "observed_rate": 0.6748
+          },
+          {
+            "predicted_prob": 0.8189,
+            "observed_rate": 0.8092
+          },
+          {
+            "predicted_prob": 0.9599,
+            "observed_rate": 0.9739
+          }
+        ],
+        "Male": [
+          {
+            "predicted_prob": 0.0057,
+            "observed_rate": 0.0011
+          },
+          {
+            "predicted_prob": 0.186,
+            "observed_rate": 0.0628
+          },
+          {
+            "predicted_prob": 0.3138,
+            "observed_rate": 0.1984
+          },
+          {
+            "predicted_prob": 0.4396,
+            "observed_rate": 0.4075
+          },
+          {
+            "predicted_prob": 0.562,
+            "observed_rate": 0.5499
+          },
+          {
+            "predicted_prob": 0.6894,
+            "observed_rate": 0.6712
+          },
+          {
+            "predicted_prob": 0.8178,
+            "observed_rate": 0.8053
+          },
+          {
+            "predicted_prob": 0.9598,
+            "observed_rate": 0.9758
+          }
+        ],
+        "Non-Binary": [
+          {
+            "predicted_prob": 0.0059,
+            "observed_rate": 0.0006
+          },
+          {
+            "predicted_prob": 0.1915,
+            "observed_rate": 0.0917
+          },
+          {
+            "predicted_prob": 0.311,
+            "observed_rate": 0.1905
+          },
+          {
+            "predicted_prob": 0.438,
+            "observed_rate": 0.4331
+          },
+          {
+            "predicted_prob": 0.5643,
+            "observed_rate": 0.6296
+          },
+          {
+            "predicted_prob": 0.6893,
+            "observed_rate": 0.6831
+          },
+          {
+            "predicted_prob": 0.8208,
+            "observed_rate": 0.774
+          },
+          {
+            "predicted_prob": 0.9596,
+            "observed_rate": 0.9716
+          }
+        ]
+      }
+    },
+    "age_group": {
+      "attribute": "age_group",
+      "summary": {
+        "demographic_parity_difference": 0.0069,
+        "demographic_parity_ratio": 0.9818,
+        "equal_opportunity_difference": 0.0077,
+        "equalized_odds_difference": 0.0077,
+        "brier_score_gap": 0.0021,
+        "max_brier_score": 0.0544
+      },
+      "groups": [
+        {
+          "group": "18-30",
+          "sample_size": 27638,
+          "positive_base_rate": 0.3507,
+          "selection_rate": 0.3776,
+          "tpr": 0.9294,
+          "fpr": 0.0794,
+          "fnr": 0.0706,
+          "precision": 0.8634,
+          "recall": 0.9294,
+          "brier_score": 0.0539,
+          "mean_predicted_prob": 0.3619,
+          "observed_outcome_rate": 0.3507
+        },
+        {
+          "group": "31-45",
+          "sample_size": 42162,
+          "positive_base_rate": 0.3495,
+          "selection_rate": 0.3763,
+          "tpr": 0.9262,
+          "fpr": 0.0808,
+          "fnr": 0.0738,
+          "precision": 0.8603,
+          "recall": 0.9262,
+          "brier_score": 0.0544,
+          "mean_predicted_prob": 0.3606,
+          "observed_outcome_rate": 0.3495
+        },
+        {
+          "group": "46-60",
+          "sample_size": 24125,
+          "positive_base_rate": 0.3447,
+          "selection_rate": 0.3707,
+          "tpr": 0.9293,
+          "fpr": 0.0769,
+          "fnr": 0.0707,
+          "precision": 0.864,
+          "recall": 0.9293,
+          "brier_score": 0.0524,
+          "mean_predicted_prob": 0.3553,
+          "observed_outcome_rate": 0.3447
+        },
+        {
+          "group": "60+",
+          "sample_size": 6005,
+          "positive_base_rate": 0.3479,
+          "selection_rate": 0.3755,
+          "tpr": 0.9339,
+          "fpr": 0.0776,
+          "fnr": 0.0661,
+          "precision": 0.8652,
+          "recall": 0.9339,
+          "brier_score": 0.0523,
+          "mean_predicted_prob": 0.3601,
+          "observed_outcome_rate": 0.3479
+        }
+      ],
+      "calibration_curves": {
+        "18-30": [
+          {
+            "predicted_prob": 0.0057,
+            "observed_rate": 0.0007
+          },
+          {
+            "predicted_prob": 0.1863,
+            "observed_rate": 0.0593
+          },
+          {
+            "predicted_prob": 0.3158,
+            "observed_rate": 0.2006
+          },
+          {
+            "predicted_prob": 0.4386,
+            "observed_rate": 0.4008
+          },
+          {
+            "predicted_prob": 0.5614,
+            "observed_rate": 0.5517
+          },
+          {
+            "predicted_prob": 0.6884,
+            "observed_rate": 0.673
+          },
+          {
+            "predicted_prob": 0.8184,
+            "observed_rate": 0.8108
+          },
+          {
+            "predicted_prob": 0.96,
+            "observed_rate": 0.9736
+          }
+        ],
+        "31-45": [
+          {
+            "predicted_prob": 0.0058,
+            "observed_rate": 0.0012
+          },
+          {
+            "predicted_prob": 0.1857,
+            "observed_rate": 0.0661
+          },
+          {
+            "predicted_prob": 0.3119,
+            "observed_rate": 0.2004
+          },
+          {
+            "predicted_prob": 0.4392,
+            "observed_rate": 0.4157
+          },
+          {
+            "predicted_prob": 0.5625,
+            "observed_rate": 0.5367
+          },
+          {
+            "predicted_prob": 0.6885,
+            "observed_rate": 0.6679
+          },
+          {
+            "predicted_prob": 0.818,
+            "observed_rate": 0.7972
+          },
+          {
+            "predicted_prob": 0.9597,
+            "observed_rate": 0.9759
+          }
+        ],
+        "46-60": [
+          {
+            "predicted_prob": 0.0057,
+            "observed_rate": 0.0014
+          },
+          {
+            "predicted_prob": 0.1884,
+            "observed_rate": 0.0614
+          },
+          {
+            "predicted_prob": 0.3139,
+            "observed_rate": 0.1857
+          },
+          {
+            "predicted_prob": 0.4379,
+            "observed_rate": 0.4077
+          },
+          {
+            "predicted_prob": 0.5639,
+            "observed_rate": 0.5448
+          },
+          {
+            "predicted_prob": 0.6902,
+            "observed_rate": 0.6727
+          },
+          {
+            "predicted_prob": 0.8185,
+            "observed_rate": 0.8164
+          },
+          {
+            "predicted_prob": 0.9596,
+            "observed_rate": 0.9749
+          }
+        ],
+        "60+": [
+          {
+            "predicted_prob": 0.0059,
+            "observed_rate": 0.0003
+          },
+          {
+            "predicted_prob": 0.187,
+            "observed_rate": 0.0385
+          },
+          {
+            "predicted_prob": 0.3123,
+            "observed_rate": 0.1421
+          },
+          {
+            "predicted_prob": 0.437,
+            "observed_rate": 0.413
+          },
+          {
+            "predicted_prob": 0.5642,
+            "observed_rate": 0.5506
+          },
+          {
+            "predicted_prob": 0.6921,
+            "observed_rate": 0.7066
+          },
+          {
+            "predicted_prob": 0.8183,
+            "observed_rate": 0.8
+          },
+          {
+            "predicted_prob": 0.9603,
+            "observed_rate": 0.9758
+          }
+        ]
+      }
+    },
+    "region": {
+      "attribute": "region",
+      "summary": {
+        "demographic_parity_difference": 0.5276,
+        "demographic_parity_ratio": 0.0913,
+        "equal_opportunity_difference": 0.2753,
+        "equalized_odds_difference": 0.2753,
+        "brier_score_gap": 0.0543,
+        "max_brier_score": 0.0848
+      },
+      "groups": [
+        {
+          "group": "Indore Industrial",
+          "sample_size": 26754,
+          "positive_base_rate": 0.5597,
+          "selection_rate": 0.5807,
+          "tpr": 0.9287,
+          "fpr": 0.1384,
+          "fnr": 0.0713,
+          "precision": 0.8951,
+          "recall": 0.9287,
+          "brier_score": 0.0692,
+          "mean_predicted_prob": 0.5476,
+          "observed_outcome_rate": 0.5597
+        },
+        {
+          "group": "Indore Urban",
+          "sample_size": 33188,
+          "positive_base_rate": 0.0257,
+          "selection_rate": 0.053,
+          "tpr": 0.6835,
+          "fpr": 0.0364,
+          "fnr": 0.3165,
+          "precision": 0.3312,
+          "recall": 0.6835,
+          "brier_score": 0.0305,
+          "mean_predicted_prob": 0.0634,
+          "observed_outcome_rate": 0.0257
+        },
+        {
+          "group": "Malwa Rural",
+          "sample_size": 19887,
+          "positive_base_rate": 0.3765,
+          "selection_rate": 0.4317,
+          "tpr": 0.9087,
+          "fpr": 0.1436,
+          "fnr": 0.0913,
+          "precision": 0.7925,
+          "recall": 0.9087,
+          "brier_score": 0.0848,
+          "mean_predicted_prob": 0.4164,
+          "observed_outcome_rate": 0.3765
+        },
+        {
+          "group": "Ujjain-Dewas Corridor",
+          "sample_size": 20101,
+          "positive_base_rate": 0.5731,
+          "selection_rate": 0.578,
+          "tpr": 0.9588,
+          "fpr": 0.0669,
+          "fnr": 0.0412,
+          "precision": 0.9506,
+          "recall": 0.9588,
+          "brier_score": 0.0406,
+          "mean_predicted_prob": 0.5427,
+          "observed_outcome_rate": 0.5731
+        }
+      ],
+      "calibration_curves": {
+        "Indore Industrial": [
+          {
+            "predicted_prob": 0.0074,
+            "observed_rate": 0.0008
+          },
+          {
+            "predicted_prob": 0.1884,
+            "observed_rate": 0.0574
+          },
+          {
+            "predicted_prob": 0.3151,
+            "observed_rate": 0.2334
+          },
+          {
+            "predicted_prob": 0.4403,
+            "observed_rate": 0.4836
+          },
+          {
+            "predicted_prob": 0.5608,
+            "observed_rate": 0.6043
+          },
+          {
+            "predicted_prob": 0.6893,
+            "observed_rate": 0.7192
+          },
+          {
+            "predicted_prob": 0.8183,
+            "observed_rate": 0.8705
+          },
+          {
+            "predicted_prob": 0.9624,
+            "observed_rate": 0.9906
+          }
+        ],
+        "Indore Urban": [
+          {
+            "predicted_prob": 0.0045,
+            "observed_rate": 0.0003
+          },
+          {
+            "predicted_prob": 0.1832,
+            "observed_rate": 0.0186
+          },
+          {
+            "predicted_prob": 0.3099,
+            "observed_rate": 0.1069
+          },
+          {
+            "predicted_prob": 0.4351,
+            "observed_rate": 0.2918
+          },
+          {
+            "predicted_prob": 0.5585,
+            "observed_rate": 0.3571
+          },
+          {
+            "predicted_prob": 0.6896,
+            "observed_rate": 0.3564
+          },
+          {
+            "predicted_prob": 0.8134,
+            "observed_rate": 0.28
+          },
+          {
+            "predicted_prob": 0.9216,
+            "observed_rate": 0.3485
+          }
+        ],
+        "Malwa Rural": [
+          {
+            "predicted_prob": 0.0109,
+            "observed_rate": 0.0048
+          },
+          {
+            "predicted_prob": 0.1865,
+            "observed_rate": 0.1056
+          },
+          {
+            "predicted_prob": 0.3132,
+            "observed_rate": 0.199
+          },
+          {
+            "predicted_prob": 0.4372,
+            "observed_rate": 0.3212
+          },
+          {
+            "predicted_prob": 0.5645,
+            "observed_rate": 0.419
+          },
+          {
+            "predicted_prob": 0.6874,
+            "observed_rate": 0.5661
+          },
+          {
+            "predicted_prob": 0.8182,
+            "observed_rate": 0.7384
+          },
+          {
+            "predicted_prob": 0.9476,
+            "observed_rate": 0.9496
+          }
+        ],
+        "Ujjain-Dewas Corridor": [
+          {
+            "predicted_prob": 0.003,
+            "observed_rate": 0.0003
+          },
+          {
+            "predicted_prob": 0.1912,
+            "observed_rate": 0.0667
+          },
+          {
+            "predicted_prob": 0.3164,
+            "observed_rate": 0.2273
+          },
+          {
+            "predicted_prob": 0.4394,
+            "observed_rate": 0.4679
+          },
+          {
+            "predicted_prob": 0.5667,
+            "observed_rate": 0.6679
+          },
+          {
+            "predicted_prob": 0.6905,
+            "observed_rate": 0.8263
+          },
+          {
+            "predicted_prob": 0.8198,
+            "observed_rate": 0.9509
+          },
+          {
+            "predicted_prob": 0.9654,
+            "observed_rate": 0.9973
+          }
+        ]
+      }
+    },
+    "preferred_language": {
+      "attribute": "preferred_language",
+      "summary": {
+        "demographic_parity_difference": 0.2219,
+        "demographic_parity_ratio": 0.522,
+        "equal_opportunity_difference": 0.0213,
+        "equalized_odds_difference": 0.0519,
+        "brier_score_gap": 0.0199,
+        "max_brier_score": 0.0625
+      },
+      "groups": [
+        {
+          "group": "Bundeli",
+          "sample_size": 5507,
+          "positive_base_rate": 0.4349,
+          "selection_rate": 0.4618,
+          "tpr": 0.9399,
+          "fpr": 0.0938,
+          "fnr": 0.0601,
+          "precision": 0.8852,
+          "recall": 0.9399,
+          "brier_score": 0.0573,
+          "mean_predicted_prob": 0.442,
+          "observed_outcome_rate": 0.4349
+        },
+        {
+          "group": "English",
+          "sample_size": 18118,
+          "positive_base_rate": 0.2175,
+          "selection_rate": 0.2424,
+          "tpr": 0.9185,
+          "fpr": 0.0544,
+          "fnr": 0.0815,
+          "precision": 0.8244,
+          "recall": 0.9185,
+          "brier_score": 0.0426,
+          "mean_predicted_prob": 0.2375,
+          "observed_outcome_rate": 0.2175
+        },
+        {
+          "group": "Hindi",
+          "sample_size": 45312,
+          "positive_base_rate": 0.3523,
+          "selection_rate": 0.3788,
+          "tpr": 0.9281,
+          "fpr": 0.08,
+          "fnr": 0.0719,
+          "precision": 0.8633,
+          "recall": 0.9281,
+          "brier_score": 0.054,
+          "mean_predicted_prob": 0.3622,
+          "observed_outcome_rate": 0.3523
+        },
+        {
+          "group": "Malwi",
+          "sample_size": 23054,
+          "positive_base_rate": 0.4336,
+          "selection_rate": 0.4643,
+          "tpr": 0.9319,
+          "fpr": 0.1063,
+          "fnr": 0.0681,
+          "precision": 0.8703,
+          "recall": 0.9319,
+          "brier_score": 0.0625,
+          "mean_predicted_prob": 0.4416,
+          "observed_outcome_rate": 0.4336
+        },
+        {
+          "group": "Marathi",
+          "sample_size": 7939,
+          "positive_base_rate": 0.3193,
+          "selection_rate": 0.3396,
+          "tpr": 0.9199,
+          "fpr": 0.0674,
+          "fnr": 0.0801,
+          "precision": 0.865,
+          "recall": 0.9199,
+          "brier_score": 0.0492,
+          "mean_predicted_prob": 0.3295,
+          "observed_outcome_rate": 0.3193
+        }
+      ],
+      "calibration_curves": {
+        "Bundeli": [
+          {
+            "predicted_prob": 0.0068,
+            "observed_rate": 0.0017
+          },
+          {
+            "predicted_prob": 0.1841,
+            "observed_rate": 0.0459
+          },
+          {
+            "predicted_prob": 0.3163,
+            "observed_rate": 0.1713
+          },
+          {
+            "predicted_prob": 0.4394,
+            "observed_rate": 0.4234
+          },
+          {
+            "predicted_prob": 0.5635,
+            "observed_rate": 0.5872
+          },
+          {
+            "predicted_prob": 0.6899,
+            "observed_rate": 0.6978
+          },
+          {
+            "predicted_prob": 0.8194,
+            "observed_rate": 0.8065
+          },
+          {
+            "predicted_prob": 0.9611,
+            "observed_rate": 0.9813
+          }
+        ],
+        "English": [
+          {
+            "predicted_prob": 0.0049,
+            "observed_rate": 0.0004
+          },
+          {
+            "predicted_prob": 0.1866,
+            "observed_rate": 0.0266
+          },
+          {
+            "predicted_prob": 0.3127,
+            "observed_rate": 0.1689
+          },
+          {
+            "predicted_prob": 0.4385,
+            "observed_rate": 0.3878
+          },
+          {
+            "predicted_prob": 0.5609,
+            "observed_rate": 0.539
+          },
+          {
+            "predicted_prob": 0.6888,
+            "observed_rate": 0.641
+          },
+          {
+            "predicted_prob": 0.8166,
+            "observed_rate": 0.7277
+          },
+          {
+            "predicted_prob": 0.9605,
+            "observed_rate": 0.9635
+          }
+        ],
+        "Hindi": [
+          {
+            "predicted_prob": 0.0058,
+            "observed_rate": 0.0008
+          },
+          {
+            "predicted_prob": 0.1867,
+            "observed_rate": 0.0584
+          },
+          {
+            "predicted_prob": 0.3133,
+            "observed_rate": 0.2021
+          },
+          {
+            "predicted_prob": 0.4389,
+            "observed_rate": 0.4173
+          },
+          {
+            "predicted_prob": 0.5631,
+            "observed_rate": 0.5541
+          },
+          {
+            "predicted_prob": 0.6894,
+            "observed_rate": 0.6755
+          },
+          {
+            "predicted_prob": 0.8185,
+            "observed_rate": 0.8109
+          },
+          {
+            "predicted_prob": 0.9601,
+            "observed_rate": 0.9759
+          }
+        ],
+        "Malwi": [
+          {
+            "predicted_prob": 0.007,
+            "observed_rate": 0.0025
+          },
+          {
+            "predicted_prob": 0.1874,
+            "observed_rate": 0.0948
+          },
+          {
+            "predicted_prob": 0.3144,
+            "observed_rate": 0.2106
+          },
+          {
+            "predicted_prob": 0.4367,
+            "observed_rate": 0.3992
+          },
+          {
+            "predicted_prob": 0.5636,
+            "observed_rate": 0.5192
+          },
+          {
+            "predicted_prob": 0.6889,
+            "observed_rate": 0.6797
+          },
+          {
+            "predicted_prob": 0.8178,
+            "observed_rate": 0.8252
+          },
+          {
+            "predicted_prob": 0.9584,
+            "observed_rate": 0.9756
+          }
+        ],
+        "Marathi": [
+          {
+            "predicted_prob": 0.0046,
+            "observed_rate": 0.0007
+          },
+          {
+            "predicted_prob": 0.1849,
+            "observed_rate": 0.0676
+          },
+          {
+            "predicted_prob": 0.312,
+            "observed_rate": 0.1575
+          },
+          {
+            "predicted_prob": 0.4422,
+            "observed_rate": 0.4272
+          },
+          {
+            "predicted_prob": 0.5589,
+            "observed_rate": 0.5367
+          },
+          {
+            "predicted_prob": 0.6875,
+            "observed_rate": 0.6636
+          },
+          {
+            "predicted_prob": 0.8201,
+            "observed_rate": 0.8235
+          },
+          {
+            "predicted_prob": 0.9608,
+            "observed_rate": 0.9789
+          }
+        ]
+      }
+    },
+    "region_x_gender": {
+      "attribute": "region_x_gender",
+      "summary": {
+        "demographic_parity_difference": 0.5432,
+        "demographic_parity_ratio": 0.0842,
+        "equal_opportunity_difference": 0.3003,
+        "equalized_odds_difference": 0.3003,
+        "brier_score_gap": 0.0566,
+        "max_brier_score": 0.087
+      },
+      "groups": [
+        {
+          "group": "Indore Industrial | Female",
+          "sample_size": 8388,
+          "positive_base_rate": 0.5502,
+          "selection_rate": 0.5727,
+          "tpr": 0.9315,
+          "fpr": 0.1338,
+          "fnr": 0.0685,
+          "precision": 0.8949,
+          "recall": 0.9315,
+          "brier_score": 0.0667,
+          "mean_predicted_prob": 0.541,
+          "observed_outcome_rate": 0.5502
+        },
+        {
+          "group": "Indore Industrial | Male",
+          "sample_size": 17507,
+          "positive_base_rate": 0.5645,
+          "selection_rate": 0.5854,
+          "tpr": 0.9281,
+          "fpr": 0.1413,
+          "fnr": 0.0719,
+          "precision": 0.8949,
+          "recall": 0.9281,
+          "brier_score": 0.0702,
+          "mean_predicted_prob": 0.5513,
+          "observed_outcome_rate": 0.5645
+        },
+        {
+          "group": "Indore Industrial | Non-Binary",
+          "sample_size": 859,
+          "positive_base_rate": 0.553,
+          "selection_rate": 0.5611,
+          "tpr": 0.9137,
+          "fpr": 0.125,
+          "fnr": 0.0863,
+          "precision": 0.9004,
+          "recall": 0.9137,
+          "brier_score": 0.0715,
+          "mean_predicted_prob": 0.5366,
+          "observed_outcome_rate": 0.553
+        },
+        {
+          "group": "Indore Urban | Female",
+          "sample_size": 10280,
+          "positive_base_rate": 0.0272,
+          "selection_rate": 0.0554,
+          "tpr": 0.7321,
+          "fpr": 0.0365,
+          "fnr": 0.2679,
+          "precision": 0.3596,
+          "recall": 0.7321,
+          "brier_score": 0.0305,
+          "mean_predicted_prob": 0.0654,
+          "observed_outcome_rate": 0.0272
+        },
+        {
+          "group": "Indore Urban | Male",
+          "sample_size": 21907,
+          "positive_base_rate": 0.0251,
+          "selection_rate": 0.052,
+          "tpr": 0.6594,
+          "fpr": 0.0364,
+          "fnr": 0.3406,
+          "precision": 0.3175,
+          "recall": 0.6594,
+          "brier_score": 0.0304,
+          "mean_predicted_prob": 0.0625,
+          "observed_outcome_rate": 0.0251
+        },
+        {
+          "group": "Indore Urban | Non-Binary",
+          "sample_size": 1001,
+          "positive_base_rate": 0.024,
+          "selection_rate": 0.05,
+          "tpr": 0.6667,
+          "fpr": 0.0348,
+          "fnr": 0.3333,
+          "precision": 0.32,
+          "recall": 0.6667,
+          "brier_score": 0.0311,
+          "mean_predicted_prob": 0.0609,
+          "observed_outcome_rate": 0.024
+        },
+        {
+          "group": "Malwa Rural | Female",
+          "sample_size": 6111,
+          "positive_base_rate": 0.3796,
+          "selection_rate": 0.4407,
+          "tpr": 0.9125,
+          "fpr": 0.1519,
+          "fnr": 0.0875,
+          "precision": 0.7861,
+          "recall": 0.9125,
+          "brier_score": 0.087,
+          "mean_predicted_prob": 0.4239,
+          "observed_outcome_rate": 0.3796
+        },
+        {
+          "group": "Malwa Rural | Male",
+          "sample_size": 13187,
+          "positive_base_rate": 0.3748,
+          "selection_rate": 0.4278,
+          "tpr": 0.9073,
+          "fpr": 0.1402,
+          "fnr": 0.0927,
+          "precision": 0.7951,
+          "recall": 0.9073,
+          "brier_score": 0.0838,
+          "mean_predicted_prob": 0.4129,
+          "observed_outcome_rate": 0.3748
+        },
+        {
+          "group": "Malwa Rural | Non-Binary",
+          "sample_size": 589,
+          "positive_base_rate": 0.382,
+          "selection_rate": 0.4261,
+          "tpr": 0.8978,
+          "fpr": 0.1346,
+          "fnr": 0.1022,
+          "precision": 0.8048,
+          "recall": 0.8978,
+          "brier_score": 0.0838,
+          "mean_predicted_prob": 0.4162,
+          "observed_outcome_rate": 0.382
+        },
+        {
+          "group": "Ujjain-Dewas Corridor | Female",
+          "sample_size": 6245,
+          "positive_base_rate": 0.5745,
+          "selection_rate": 0.5809,
+          "tpr": 0.9585,
+          "fpr": 0.0711,
+          "fnr": 0.0415,
+          "precision": 0.9479,
+          "recall": 0.9585,
+          "brier_score": 0.0409,
+          "mean_predicted_prob": 0.5428,
+          "observed_outcome_rate": 0.5745
+        },
+        {
+          "group": "Ujjain-Dewas Corridor | Male",
+          "sample_size": 13271,
+          "positive_base_rate": 0.5715,
+          "selection_rate": 0.5759,
+          "tpr": 0.9589,
+          "fpr": 0.0652,
+          "fnr": 0.0411,
+          "precision": 0.9515,
+          "recall": 0.9589,
+          "brier_score": 0.0404,
+          "mean_predicted_prob": 0.5418,
+          "observed_outcome_rate": 0.5715
+        },
+        {
+          "group": "Ujjain-Dewas Corridor | Non-Binary",
+          "sample_size": 585,
+          "positive_base_rate": 0.5932,
+          "selection_rate": 0.5932,
+          "tpr": 0.9597,
+          "fpr": 0.0588,
+          "fnr": 0.0403,
+          "precision": 0.9597,
+          "recall": 0.9597,
+          "brier_score": 0.0428,
+          "mean_predicted_prob": 0.5641,
+          "observed_outcome_rate": 0.5932
+        }
+      ],
+      "calibration_curves": {
+        "Indore Industrial | Female": [
+          {
+            "predicted_prob": 0.0076,
+            "observed_rate": 0.0008
+          },
+          {
+            "predicted_prob": 0.1864,
+            "observed_rate": 0.0663
+          },
+          {
+            "predicted_prob": 0.3163,
+            "observed_rate": 0.2169
+          },
+          {
+            "predicted_prob": 0.4382,
+            "observed_rate": 0.4725
+          },
+          {
+            "predicted_prob": 0.5619,
+            "observed_rate": 0.5645
+          },
+          {
+            "predicted_prob": 0.6891,
+            "observed_rate": 0.7082
+          },
+          {
+            "predicted_prob": 0.819,
+            "observed_rate": 0.9012
+          },
+          {
+            "predicted_prob": 0.9628,
+            "observed_rate": 0.9891
+          }
+        ],
+        "Indore Industrial | Male": [
+          {
+            "predicted_prob": 0.0074,
+            "observed_rate": 0.0008
+          },
+          {
+            "predicted_prob": 0.1892,
+            "observed_rate": 0.055
+          },
+          {
+            "predicted_prob": 0.3146,
+            "observed_rate": 0.2393
+          },
+          {
+            "predicted_prob": 0.4413,
+            "observed_rate": 0.4867
+          },
+          {
+            "predicted_prob": 0.5602,
+            "observed_rate": 0.6209
+          },
+          {
+            "predicted_prob": 0.6891,
+            "observed_rate": 0.7204
+          },
+          {
+            "predicted_prob": 0.8178,
+            "observed_rate": 0.8578
+          },
+          {
+            "predicted_prob": 0.9622,
+            "observed_rate": 0.9916
+          }
+        ],
+        "Indore Industrial | Non-Binary": [
+          {
+            "predicted_prob": 0.0067,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.196,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.312,
+            "observed_rate": 0.2683
+          },
+          {
+            "predicted_prob": 0.4393,
+            "observed_rate": 0.5172
+          },
+          {
+            "predicted_prob": 0.5641,
+            "observed_rate": 0.617
+          },
+          {
+            "predicted_prob": 0.694,
+            "observed_rate": 0.7969
+          },
+          {
+            "predicted_prob": 0.8228,
+            "observed_rate": 0.8471
+          },
+          {
+            "predicted_prob": 0.9623,
+            "observed_rate": 0.986
+          }
+        ],
+        "Indore Urban | Female": [
+          {
+            "predicted_prob": 0.0046,
+            "observed_rate": 0.0002
+          },
+          {
+            "predicted_prob": 0.1858,
+            "observed_rate": 0.0088
+          },
+          {
+            "predicted_prob": 0.3098,
+            "observed_rate": 0.1061
+          },
+          {
+            "predicted_prob": 0.4296,
+            "observed_rate": 0.2839
+          },
+          {
+            "predicted_prob": 0.5639,
+            "observed_rate": 0.383
+          },
+          {
+            "predicted_prob": 0.6883,
+            "observed_rate": 0.3629
+          },
+          {
+            "predicted_prob": 0.8162,
+            "observed_rate": 0.315
+          },
+          {
+            "predicted_prob": 0.9279,
+            "observed_rate": 0.4095
+          }
+        ],
+        "Indore Urban | Male": [
+          {
+            "predicted_prob": 0.0045,
+            "observed_rate": 0.0003
+          },
+          {
+            "predicted_prob": 0.1818,
+            "observed_rate": 0.0226
+          },
+          {
+            "predicted_prob": 0.3101,
+            "observed_rate": 0.1063
+          },
+          {
+            "predicted_prob": 0.4377,
+            "observed_rate": 0.2978
+          },
+          {
+            "predicted_prob": 0.5567,
+            "observed_rate": 0.3353
+          },
+          {
+            "predicted_prob": 0.6904,
+            "observed_rate": 0.3655
+          },
+          {
+            "predicted_prob": 0.8113,
+            "observed_rate": 0.2597
+          },
+          {
+            "predicted_prob": 0.9187,
+            "observed_rate": 0.3241
+          }
+        ],
+        "Indore Urban | Non-Binary": [
+          {
+            "predicted_prob": 0.0042,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.186,
+            "observed_rate": 0.0323
+          },
+          {
+            "predicted_prob": 0.3061,
+            "observed_rate": 0.1304
+          },
+          {
+            "predicted_prob": 0.4305,
+            "observed_rate": 0.2353
+          },
+          {
+            "predicted_prob": 0.5448,
+            "observed_rate": 0.7778
+          },
+          {
+            "predicted_prob": 0.6868,
+            "observed_rate": 0.1765
+          },
+          {
+            "predicted_prob": 0.821,
+            "observed_rate": 0.2667
+          },
+          {
+            "predicted_prob": 0.9202,
+            "observed_rate": 0.2222
+          }
+        ],
+        "Malwa Rural | Female": [
+          {
+            "predicted_prob": 0.0107,
+            "observed_rate": 0.0045
+          },
+          {
+            "predicted_prob": 0.1879,
+            "observed_rate": 0.0976
+          },
+          {
+            "predicted_prob": 0.3121,
+            "observed_rate": 0.1752
+          },
+          {
+            "predicted_prob": 0.4369,
+            "observed_rate": 0.3302
+          },
+          {
+            "predicted_prob": 0.5648,
+            "observed_rate": 0.4031
+          },
+          {
+            "predicted_prob": 0.6873,
+            "observed_rate": 0.58
+          },
+          {
+            "predicted_prob": 0.8193,
+            "observed_rate": 0.7274
+          },
+          {
+            "predicted_prob": 0.9472,
+            "observed_rate": 0.9424
+          }
+        ],
+        "Malwa Rural | Male": [
+          {
+            "predicted_prob": 0.0109,
+            "observed_rate": 0.0049
+          },
+          {
+            "predicted_prob": 0.1858,
+            "observed_rate": 0.1046
+          },
+          {
+            "predicted_prob": 0.3139,
+            "observed_rate": 0.2138
+          },
+          {
+            "predicted_prob": 0.437,
+            "observed_rate": 0.3133
+          },
+          {
+            "predicted_prob": 0.5646,
+            "observed_rate": 0.423
+          },
+          {
+            "predicted_prob": 0.6872,
+            "observed_rate": 0.5631
+          },
+          {
+            "predicted_prob": 0.8177,
+            "observed_rate": 0.7442
+          },
+          {
+            "predicted_prob": 0.9479,
+            "observed_rate": 0.9532
+          }
+        ],
+        "Malwa Rural | Non-Binary": [
+          {
+            "predicted_prob": 0.0145,
+            "observed_rate": 0.004
+          },
+          {
+            "predicted_prob": 0.1897,
+            "observed_rate": 0.2059
+          },
+          {
+            "predicted_prob": 0.3089,
+            "observed_rate": 0.087
+          },
+          {
+            "predicted_prob": 0.4446,
+            "observed_rate": 0.3939
+          },
+          {
+            "predicted_prob": 0.5615,
+            "observed_rate": 0.5
+          },
+          {
+            "predicted_prob": 0.694,
+            "observed_rate": 0.4828
+          },
+          {
+            "predicted_prob": 0.8205,
+            "observed_rate": 0.7222
+          },
+          {
+            "predicted_prob": 0.9461,
+            "observed_rate": 0.9481
+          }
+        ],
+        "Ujjain-Dewas Corridor | Female": [
+          {
+            "predicted_prob": 0.003,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.1919,
+            "observed_rate": 0.0476
+          },
+          {
+            "predicted_prob": 0.3144,
+            "observed_rate": 0.2442
+          },
+          {
+            "predicted_prob": 0.4361,
+            "observed_rate": 0.5
+          },
+          {
+            "predicted_prob": 0.5665,
+            "observed_rate": 0.6525
+          },
+          {
+            "predicted_prob": 0.6887,
+            "observed_rate": 0.8289
+          },
+          {
+            "predicted_prob": 0.8195,
+            "observed_rate": 0.9478
+          },
+          {
+            "predicted_prob": 0.9654,
+            "observed_rate": 0.9984
+          }
+        ],
+        "Ujjain-Dewas Corridor | Male": [
+          {
+            "predicted_prob": 0.003,
+            "observed_rate": 0.0004
+          },
+          {
+            "predicted_prob": 0.1904,
+            "observed_rate": 0.0731
+          },
+          {
+            "predicted_prob": 0.3173,
+            "observed_rate": 0.2194
+          },
+          {
+            "predicted_prob": 0.4412,
+            "observed_rate": 0.4559
+          },
+          {
+            "predicted_prob": 0.5664,
+            "observed_rate": 0.671
+          },
+          {
+            "predicted_prob": 0.6919,
+            "observed_rate": 0.8215
+          },
+          {
+            "predicted_prob": 0.82,
+            "observed_rate": 0.9561
+          },
+          {
+            "predicted_prob": 0.9654,
+            "observed_rate": 0.9968
+          }
+        ],
+        "Ujjain-Dewas Corridor | Non-Binary": [
+          {
+            "predicted_prob": 0.0015,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.1975,
+            "observed_rate": 0.1053
+          },
+          {
+            "predicted_prob": 0.3178,
+            "observed_rate": 0.2222
+          },
+          {
+            "predicted_prob": 0.4292,
+            "observed_rate": 0.4211
+          },
+          {
+            "predicted_prob": 0.5779,
+            "observed_rate": 0.8
+          },
+          {
+            "predicted_prob": 0.6771,
+            "observed_rate": 0.9062
+          },
+          {
+            "predicted_prob": 0.8167,
+            "observed_rate": 0.8537
+          },
+          {
+            "predicted_prob": 0.9661,
+            "observed_rate": 0.9961
+          }
+        ]
+      }
+    },
+    "age_group_x_gender": {
+      "attribute": "age_group_x_gender",
+      "summary": {
+        "demographic_parity_difference": 0.0303,
+        "demographic_parity_ratio": 0.9219,
+        "equal_opportunity_difference": 0.0277,
+        "equalized_odds_difference": 0.0289,
+        "brier_score_gap": 0.0052,
+        "max_brier_score": 0.056
+      },
+      "groups": [
+        {
+          "group": "18-30 | Female",
+          "sample_size": 8554,
+          "positive_base_rate": 0.3471,
+          "selection_rate": 0.3757,
+          "tpr": 0.9336,
+          "fpr": 0.0791,
+          "fnr": 0.0664,
+          "precision": 0.8625,
+          "recall": 0.9336,
+          "brier_score": 0.0529,
+          "mean_predicted_prob": 0.36,
+          "observed_outcome_rate": 0.3471
+        },
+        {
+          "group": "18-30 | Male",
+          "sample_size": 18226,
+          "positive_base_rate": 0.3536,
+          "selection_rate": 0.3793,
+          "tpr": 0.9271,
+          "fpr": 0.0798,
+          "fnr": 0.0729,
+          "precision": 0.864,
+          "recall": 0.9271,
+          "brier_score": 0.0543,
+          "mean_predicted_prob": 0.3634,
+          "observed_outcome_rate": 0.3536
+        },
+        {
+          "group": "18-30 | Non-Binary",
+          "sample_size": 858,
+          "positive_base_rate": 0.3275,
+          "selection_rate": 0.3578,
+          "tpr": 0.9395,
+          "fpr": 0.0745,
+          "fnr": 0.0605,
+          "precision": 0.8599,
+          "recall": 0.9395,
+          "brier_score": 0.0539,
+          "mean_predicted_prob": 0.3488,
+          "observed_outcome_rate": 0.3275
+        },
+        {
+          "group": "31-45 | Female",
+          "sample_size": 12982,
+          "positive_base_rate": 0.3518,
+          "selection_rate": 0.3788,
+          "tpr": 0.9284,
+          "fpr": 0.0805,
+          "fnr": 0.0716,
+          "precision": 0.8623,
+          "recall": 0.9284,
+          "brier_score": 0.0545,
+          "mean_predicted_prob": 0.3635,
+          "observed_outcome_rate": 0.3518
+        },
+        {
+          "group": "31-45 | Male",
+          "sample_size": 27897,
+          "positive_base_rate": 0.3477,
+          "selection_rate": 0.3751,
+          "tpr": 0.9259,
+          "fpr": 0.0814,
+          "fnr": 0.0741,
+          "precision": 0.8585,
+          "recall": 0.9259,
+          "brier_score": 0.0544,
+          "mean_predicted_prob": 0.3591,
+          "observed_outcome_rate": 0.3477
+        },
+        {
+          "group": "31-45 | Non-Binary",
+          "sample_size": 1283,
+          "positive_base_rate": 0.364,
+          "selection_rate": 0.378,
+          "tpr": 0.9122,
+          "fpr": 0.0723,
+          "fnr": 0.0878,
+          "precision": 0.8784,
+          "recall": 0.9122,
+          "brier_score": 0.056,
+          "mean_predicted_prob": 0.3659,
+          "observed_outcome_rate": 0.364
+        },
+        {
+          "group": "46-60 | Female",
+          "sample_size": 7620,
+          "positive_base_rate": 0.3407,
+          "selection_rate": 0.3726,
+          "tpr": 0.9353,
+          "fpr": 0.0818,
+          "fnr": 0.0647,
+          "precision": 0.8552,
+          "recall": 0.9353,
+          "brier_score": 0.0519,
+          "mean_predicted_prob": 0.3542,
+          "observed_outcome_rate": 0.3407
+        },
+        {
+          "group": "46-60 | Male",
+          "sample_size": 15801,
+          "positive_base_rate": 0.3459,
+          "selection_rate": 0.3694,
+          "tpr": 0.9272,
+          "fpr": 0.0744,
+          "fnr": 0.0728,
+          "precision": 0.8683,
+          "recall": 0.9272,
+          "brier_score": 0.0525,
+          "mean_predicted_prob": 0.3554,
+          "observed_outcome_rate": 0.3459
+        },
+        {
+          "group": "46-60 | Non-Binary",
+          "sample_size": 704,
+          "positive_base_rate": 0.3594,
+          "selection_rate": 0.3793,
+          "tpr": 0.913,
+          "fpr": 0.0798,
+          "fnr": 0.087,
+          "precision": 0.8652,
+          "recall": 0.913,
+          "brier_score": 0.0557,
+          "mean_predicted_prob": 0.3672,
+          "observed_outcome_rate": 0.3594
+        },
+        {
+          "group": "60+ | Female",
+          "sample_size": 1868,
+          "positive_base_rate": 0.3592,
+          "selection_rate": 0.3881,
+          "tpr": 0.924,
+          "fpr": 0.0877,
+          "fnr": 0.076,
+          "precision": 0.8552,
+          "recall": 0.924,
+          "brier_score": 0.0556,
+          "mean_predicted_prob": 0.371,
+          "observed_outcome_rate": 0.3592
+        },
+        {
+          "group": "60+ | Male",
+          "sample_size": 3948,
+          "positive_base_rate": 0.3414,
+          "selection_rate": 0.3696,
+          "tpr": 0.9399,
+          "fpr": 0.0738,
+          "fnr": 0.0601,
+          "precision": 0.8684,
+          "recall": 0.9399,
+          "brier_score": 0.0508,
+          "mean_predicted_prob": 0.3545,
+          "observed_outcome_rate": 0.3414
+        },
+        {
+          "group": "60+ | Non-Binary",
+          "sample_size": 189,
+          "positive_base_rate": 0.3704,
+          "selection_rate": 0.3757,
+          "tpr": 0.9143,
+          "fpr": 0.0588,
+          "fnr": 0.0857,
+          "precision": 0.9014,
+          "recall": 0.9143,
+          "brier_score": 0.0511,
+          "mean_predicted_prob": 0.3694,
+          "observed_outcome_rate": 0.3704
+        }
+      ],
+      "calibration_curves": {
+        "18-30 | Female": [
+          {
+            "predicted_prob": 0.0057,
+            "observed_rate": 0.0005
+          },
+          {
+            "predicted_prob": 0.1845,
+            "observed_rate": 0.0497
+          },
+          {
+            "predicted_prob": 0.3181,
+            "observed_rate": 0.1774
+          },
+          {
+            "predicted_prob": 0.4352,
+            "observed_rate": 0.4058
+          },
+          {
+            "predicted_prob": 0.5625,
+            "observed_rate": 0.5356
+          },
+          {
+            "predicted_prob": 0.6888,
+            "observed_rate": 0.6747
+          },
+          {
+            "predicted_prob": 0.8202,
+            "observed_rate": 0.8124
+          },
+          {
+            "predicted_prob": 0.9594,
+            "observed_rate": 0.9722
+          }
+        ],
+        "18-30 | Male": [
+          {
+            "predicted_prob": 0.0057,
+            "observed_rate": 0.0009
+          },
+          {
+            "predicted_prob": 0.1867,
+            "observed_rate": 0.0648
+          },
+          {
+            "predicted_prob": 0.3145,
+            "observed_rate": 0.2137
+          },
+          {
+            "predicted_prob": 0.44,
+            "observed_rate": 0.4012
+          },
+          {
+            "predicted_prob": 0.561,
+            "observed_rate": 0.557
+          },
+          {
+            "predicted_prob": 0.6878,
+            "observed_rate": 0.6694
+          },
+          {
+            "predicted_prob": 0.8174,
+            "observed_rate": 0.8117
+          },
+          {
+            "predicted_prob": 0.9603,
+            "observed_rate": 0.9757
+          }
+        ],
+        "18-30 | Non-Binary": [
+          {
+            "predicted_prob": 0.006,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.1985,
+            "observed_rate": 0.0385
+          },
+          {
+            "predicted_prob": 0.3245,
+            "observed_rate": 0.125
+          },
+          {
+            "predicted_prob": 0.4395,
+            "observed_rate": 0.3514
+          },
+          {
+            "predicted_prob": 0.5608,
+            "observed_rate": 0.6071
+          },
+          {
+            "predicted_prob": 0.701,
+            "observed_rate": 0.7429
+          },
+          {
+            "predicted_prob": 0.8216,
+            "observed_rate": 0.7736
+          },
+          {
+            "predicted_prob": 0.9608,
+            "observed_rate": 0.9424
+          }
+        ],
+        "31-45 | Female": [
+          {
+            "predicted_prob": 0.0058,
+            "observed_rate": 0.0012
+          },
+          {
+            "predicted_prob": 0.1872,
+            "observed_rate": 0.0636
+          },
+          {
+            "predicted_prob": 0.3108,
+            "observed_rate": 0.1996
+          },
+          {
+            "predicted_prob": 0.4361,
+            "observed_rate": 0.4041
+          },
+          {
+            "predicted_prob": 0.5641,
+            "observed_rate": 0.5395
+          },
+          {
+            "predicted_prob": 0.6885,
+            "observed_rate": 0.6768
+          },
+          {
+            "predicted_prob": 0.8189,
+            "observed_rate": 0.8005
+          },
+          {
+            "predicted_prob": 0.9601,
+            "observed_rate": 0.9735
+          }
+        ],
+        "31-45 | Male": [
+          {
+            "predicted_prob": 0.0058,
+            "observed_rate": 0.0013
+          },
+          {
+            "predicted_prob": 0.1849,
+            "observed_rate": 0.0648
+          },
+          {
+            "predicted_prob": 0.3128,
+            "observed_rate": 0.199
+          },
+          {
+            "predicted_prob": 0.4407,
+            "observed_rate": 0.4209
+          },
+          {
+            "predicted_prob": 0.5617,
+            "observed_rate": 0.5305
+          },
+          {
+            "predicted_prob": 0.6888,
+            "observed_rate": 0.6641
+          },
+          {
+            "predicted_prob": 0.8175,
+            "observed_rate": 0.7958
+          },
+          {
+            "predicted_prob": 0.9594,
+            "observed_rate": 0.9765
+          }
+        ],
+        "31-45 | Non-Binary": [
+          {
+            "predicted_prob": 0.0062,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.1867,
+            "observed_rate": 0.1154
+          },
+          {
+            "predicted_prob": 0.3059,
+            "observed_rate": 0.2391
+          },
+          {
+            "predicted_prob": 0.4363,
+            "observed_rate": 0.4211
+          },
+          {
+            "predicted_prob": 0.5643,
+            "observed_rate": 0.6471
+          },
+          {
+            "predicted_prob": 0.6819,
+            "observed_rate": 0.661
+          },
+          {
+            "predicted_prob": 0.819,
+            "observed_rate": 0.7931
+          },
+          {
+            "predicted_prob": 0.9604,
+            "observed_rate": 0.9896
+          }
+        ],
+        "46-60 | Female": [
+          {
+            "predicted_prob": 0.0057,
+            "observed_rate": 0.001
+          },
+          {
+            "predicted_prob": 0.1882,
+            "observed_rate": 0.0565
+          },
+          {
+            "predicted_prob": 0.3134,
+            "observed_rate": 0.1706
+          },
+          {
+            "predicted_prob": 0.4383,
+            "observed_rate": 0.4008
+          },
+          {
+            "predicted_prob": 0.5646,
+            "observed_rate": 0.4892
+          },
+          {
+            "predicted_prob": 0.6884,
+            "observed_rate": 0.6723
+          },
+          {
+            "predicted_prob": 0.8165,
+            "observed_rate": 0.8195
+          },
+          {
+            "predicted_prob": 0.9604,
+            "observed_rate": 0.9766
+          }
+        ],
+        "46-60 | Male": [
+          {
+            "predicted_prob": 0.0057,
+            "observed_rate": 0.0015
+          },
+          {
+            "predicted_prob": 0.1885,
+            "observed_rate": 0.0649
+          },
+          {
+            "predicted_prob": 0.3143,
+            "observed_rate": 0.1942
+          },
+          {
+            "predicted_prob": 0.4376,
+            "observed_rate": 0.4033
+          },
+          {
+            "predicted_prob": 0.5633,
+            "observed_rate": 0.5705
+          },
+          {
+            "predicted_prob": 0.6912,
+            "observed_rate": 0.6757
+          },
+          {
+            "predicted_prob": 0.8192,
+            "observed_rate": 0.8163
+          },
+          {
+            "predicted_prob": 0.9595,
+            "observed_rate": 0.974
+          }
+        ],
+        "46-60 | Non-Binary": [
+          {
+            "predicted_prob": 0.0058,
+            "observed_rate": 0.0028
+          },
+          {
+            "predicted_prob": 0.1885,
+            "observed_rate": 0.04
+          },
+          {
+            "predicted_prob": 0.3109,
+            "observed_rate": 0.1562
+          },
+          {
+            "predicted_prob": 0.4417,
+            "observed_rate": 0.5769
+          },
+          {
+            "predicted_prob": 0.5667,
+            "observed_rate": 0.6154
+          },
+          {
+            "predicted_prob": 0.6896,
+            "observed_rate": 0.625
+          },
+          {
+            "predicted_prob": 0.8246,
+            "observed_rate": 0.7742
+          },
+          {
+            "predicted_prob": 0.9554,
+            "observed_rate": 0.9765
+          }
+        ],
+        "60+ | Female": [
+          {
+            "predicted_prob": 0.0069,
+            "observed_rate": 0.0011
+          },
+          {
+            "predicted_prob": 0.1959,
+            "observed_rate": 0.029
+          },
+          {
+            "predicted_prob": 0.3076,
+            "observed_rate": 0.1618
+          },
+          {
+            "predicted_prob": 0.4343,
+            "observed_rate": 0.5286
+          },
+          {
+            "predicted_prob": 0.5656,
+            "observed_rate": 0.5
+          },
+          {
+            "predicted_prob": 0.6879,
+            "observed_rate": 0.6709
+          },
+          {
+            "predicted_prob": 0.8222,
+            "observed_rate": 0.8146
+          },
+          {
+            "predicted_prob": 0.959,
+            "observed_rate": 0.9735
+          }
+        ],
+        "60+ | Male": [
+          {
+            "predicted_prob": 0.0055,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.181,
+            "observed_rate": 0.0301
+          },
+          {
+            "predicted_prob": 0.3158,
+            "observed_rate": 0.1261
+          },
+          {
+            "predicted_prob": 0.4384,
+            "observed_rate": 0.3647
+          },
+          {
+            "predicted_prob": 0.5634,
+            "observed_rate": 0.5732
+          },
+          {
+            "predicted_prob": 0.694,
+            "observed_rate": 0.7151
+          },
+          {
+            "predicted_prob": 0.8161,
+            "observed_rate": 0.7985
+          },
+          {
+            "predicted_prob": 0.9607,
+            "observed_rate": 0.9778
+          }
+        ],
+        "60+ | Non-Binary": [
+          {
+            "predicted_prob": 0.0042,
+            "observed_rate": 0.0
+          },
+          {
+            "predicted_prob": 0.2147,
+            "observed_rate": 0.3333
+          },
+          {
+            "predicted_prob": 0.2836,
+            "observed_rate": 0.3333
+          },
+          {
+            "predicted_prob": 0.4299,
+            "observed_rate": 0.4286
+          },
+          {
+            "predicted_prob": 0.5758,
+            "observed_rate": 0.6667
+          },
+          {
+            "predicted_prob": 0.6919,
+            "observed_rate": 0.875
+          },
+          {
+            "predicted_prob": 0.8196,
+            "observed_rate": 0.5
+          },
+          {
+            "predicted_prob": 0.9639,
+            "observed_rate": 0.963
+          }
+        ]
+      }
+    }
+  },
+  "fairness_tradeoff_guidance": {
+    "impossibility_note": "Because baseline High-consumption prevalence differs across regions and facility types (e.g., industrial/cold-storage corridors vs solar parks), Demographic Parity and Equal Opportunity / Calibration cannot generally be satisfied simultaneously.",
+    "predictive_vs_decision_fairness": "Predictive accuracy fairness (equal calibration, TPR/FPR across groups for true energy load) must be distinguished from downstream site-selection fairness (how intervention resources, audits, or compliance penalties are allocated). Equalizing selection rates across regions with genuinely different industrial loads can mask true high-emission sites, whereas Equal Opportunity & Calibration ensure comparable detection accuracy once facility load is accounted for."
+  }
+}

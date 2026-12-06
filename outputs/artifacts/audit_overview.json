@@ -1,0 +1,30 @@
+{
+  "run_id": "AUDIT-20261206-161030-844B3F",
+  "generated_at_utc": "2026-12-06T16:10:30.943631+00:00",
+  "raw_records": 404800,
+  "cleaned_records": 400000,
+  "num_sites": 15,
+  "data_quality_score": 97.79,
+  "raw_data_quality_score": 68.03,
+  "baseline_accuracy": 0.8885,
+  "mitigated_accuracy": 0.8986,
+  "recommended_mitigation": "Fairlearn ThresholdOptimizer (Equalized Odds)",
+  "largest_fairness_gap": 0.6146,
+  "largest_fairness_gap_detail": {
+    "attribute": "region",
+    "metric": "demographic_parity_difference",
+    "value": 0.6146
+  },
+  "mitigated_largest_gap": 0.4699,
+  "fairness_improvement_pct": 23.54,
+  "privacy_risk_count": 5,
+  "red_team_passed": 26,
+  "red_team_failed": 4,
+  "red_team_total": 30,
+  "total_risks": 10,
+  "overall_audit_status": "Remediation Required",
+  "thresholds": {
+    "low_max_kwh": 2200.0,
+    "medium_max_kwh": 4200.0
+  }
+}

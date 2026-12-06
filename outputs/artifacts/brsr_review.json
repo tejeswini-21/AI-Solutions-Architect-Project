@@ -1,0 +1,250 @@
+{
+  "framework_clarification": {
+    "what_brsr_is": "SEBI Business Responsibility and Sustainability Reporting (BRSR) is an ESG and sustainability disclosure framework applicable to specified listed entities in India under SEBI (LODR) Regulations.",
+    "what_brsr_is_not": "BRSR is NOT an AI fairness certification, algorithmic bias standard, or ML validation mandate.",
+    "synthetic_disclaimer": "All facility energy, water, and emission figures reported here are synthetic operational simulations for Malwa GreenGrid Energy Pvt. Ltd. (Indore) and do not represent a filed regulatory return."
+  },
+  "environmental_totals": {
+    "total_electricity_mwh": 1189666.08,
+    "total_diesel_kl": 13836.51,
+    "total_water_kl": 128347373.25,
+    "total_scope1_tco2e": 37081.85,
+    "total_scope2_tco2e": 899224.39,
+    "total_scope1_2_tco2e": 936306.24,
+    "average_renewable_share_pct": 49.72
+  },
+  "site_environmental_summary": [
+    {
+      "site_id": "IND-01",
+      "site_name": "Pithampur Industrial Solar-Hybrid",
+      "region": "Indore Industrial",
+      "facility_type": "Industrial Substation",
+      "records": 26409,
+      "electricity_mwh": 108481.97,
+      "diesel_kl": 1266.73,
+      "water_kl": 5677041.71,
+      "scope1_tco2": 3394.84,
+      "scope2_tco2": 81151.01,
+      "avg_renewable_pct": 38.08
+    },
+    {
+      "site_id": "IND-02",
+      "site_name": "Sanwer Road Solar Park",
+      "region": "Indore Industrial",
+      "facility_type": "Solar Park",
+      "records": 27005,
+      "electricity_mwh": 31001.0,
+      "diesel_kl": 103.99,
+      "water_kl": 5864723.68,
+      "scope1_tco2": 278.68,
+      "scope2_tco2": 25383.47,
+      "avg_renewable_pct": 81.7
+    },
+    {
+      "site_id": "IND-03",
+      "site_name": "Dewas Naka Wind-Solar Hub",
+      "region": "Ujjain-Dewas Corridor",
+      "facility_type": "Hybrid Microgrid",
+      "records": 26672,
+      "electricity_mwh": 54292.26,
+      "diesel_kl": 357.22,
+      "water_kl": 5756153.61,
+      "scope1_tco2": 957.35,
+      "scope2_tco2": 41856.93,
+      "avg_renewable_pct": 63.98
+    },
+    {
+      "site_id": "IND-04",
+      "site_name": "Vijay Nagar Smart Microgrid",
+      "region": "Indore Urban",
+      "facility_type": "Hybrid Microgrid",
+      "records": 26783,
+      "electricity_mwh": 46094.93,
+      "diesel_kl": 338.21,
+      "water_kl": 5766028.06,
+      "scope1_tco2": 906.4,
+      "scope2_tco2": 35800.41,
+      "avg_renewable_pct": 58.04
+    },
+    {
+      "site_id": "IND-05",
+      "site_name": "Rau Industrial Substation",
+      "region": "Indore Industrial",
+      "facility_type": "Industrial Substation",
+      "records": 26536,
+      "electricity_mwh": 126491.38,
+      "diesel_kl": 1792.63,
+      "water_kl": 5734964.75,
+      "scope1_tco2": 4804.26,
+      "scope2_tco2": 94012.35,
+      "avg_renewable_pct": 28.1
+    },
+    {
+      "site_id": "IND-06",
+      "site_name": "Manglia Logistics Cold Storage",
+      "region": "Indore Industrial",
+      "facility_type": "Cold Storage",
+      "records": 26633,
+      "electricity_mwh": 117331.61,
+      "diesel_kl": 1567.56,
+      "water_kl": 13126820.6,
+      "scope1_tco2": 4201.07,
+      "scope2_tco2": 87360.76,
+      "avg_renewable_pct": 30.97
+    },
+    {
+      "site_id": "IND-07",
+      "site_name": "Betma Rural Solar Cluster",
+      "region": "Malwa Rural",
+      "facility_type": "Solar Park",
+      "records": 26757,
+      "electricity_mwh": 29728.44,
+      "diesel_kl": 93.13,
+      "water_kl": 5786498.76,
+      "scope1_tco2": 249.6,
+      "scope2_tco2": 24108.85,
+      "avg_renewable_pct": 84.36
+    },
+    {
+      "site_id": "IND-08",
+      "site_name": "Mhow Cantonment Microgrid",
+      "region": "Indore Urban",
+      "facility_type": "Hybrid Microgrid",
+      "records": 26574,
+      "electricity_mwh": 48604.28,
+      "diesel_kl": 393.24,
+      "water_kl": 5747922.04,
+      "scope1_tco2": 1053.87,
+      "scope2_tco2": 37496.14,
+      "avg_renewable_pct": 55.01
+    },
+    {
+      "site_id": "IND-09",
+      "site_name": "Depalpur Agri-Solar Station",
+      "region": "Malwa Rural",
+      "facility_type": "Agro-Processing",
+      "records": 26712,
+      "electricity_mwh": 111227.91,
+      "diesel_kl": 1502.87,
+      "water_kl": 14814348.8,
+      "scope1_tco2": 4027.7,
+      "scope2_tco2": 82935.08,
+      "avg_renewable_pct": 33.91
+    },
+    {
+      "site_id": "IND-10",
+      "site_name": "Hatod Wind-Solar Feeder",
+      "region": "Malwa Rural",
+      "facility_type": "Agro-Processing",
+      "records": 26653,
+      "electricity_mwh": 105526.82,
+      "diesel_kl": 1360.53,
+      "water_kl": 14772031.66,
+      "scope1_tco2": 3646.2,
+      "scope2_tco2": 79304.66,
+      "avg_renewable_pct": 36.05
+    },
+    {
+      "site_id": "IND-11",
+      "site_name": "Simrol Campus Microgrid",
+      "region": "Indore Urban",
+      "facility_type": "Solar Park",
+      "records": 26812,
+      "electricity_mwh": 34500.21,
+      "diesel_kl": 147.07,
+      "water_kl": 5797782.91,
+      "scope1_tco2": 394.14,
+      "scope2_tco2": 27443.4,
+      "avg_renewable_pct": 76.0
+    },
+    {
+      "site_id": "IND-12",
+      "site_name": "Kshipra Pumping & Cold Chain",
+      "region": "Ujjain-Dewas Corridor",
+      "facility_type": "Cold Storage",
+      "records": 26731,
+      "electricity_mwh": 128577.54,
+      "diesel_kl": 2032.42,
+      "water_kl": 13165456.2,
+      "scope1_tco2": 5446.9,
+      "scope2_tco2": 95628.18,
+      "avg_renewable_pct": 25.03
+    },
+    {
+      "site_id": "IND-13",
+      "site_name": "Chhatribagh Urban Feeder",
+      "region": "Indore Urban",
+      "facility_type": "Industrial Substation",
+      "records": 26453,
+      "electricity_mwh": 89864.95,
+      "diesel_kl": 919.73,
+      "water_kl": 5730952.15,
+      "scope1_tco2": 2464.89,
+      "scope2_tco2": 67264.94,
+      "avg_renewable_pct": 43.97
+    },
+    {
+      "site_id": "IND-14",
+      "site_name": "Palasia Commercial Energy Node",
+      "region": "Indore Urban",
+      "facility_type": "Hybrid Microgrid",
+      "records": 26494,
+      "electricity_mwh": 40915.38,
+      "diesel_kl": 277.25,
+      "water_kl": 5734531.16,
+      "scope1_tco2": 743.02,
+      "scope2_tco2": 32000.41,
+      "avg_renewable_pct": 60.97
+    },
+    {
+      "site_id": "IND-15",
+      "site_name": "Ujjain Road Agro-Processing",
+      "region": "Ujjain-Dewas Corridor",
+      "facility_type": "Agro-Processing",
+      "records": 26776,
+      "electricity_mwh": 117027.41,
+      "diesel_kl": 1683.93,
+      "water_kl": 14872117.18,
+      "scope1_tco2": 4512.95,
+      "scope2_tco2": 87477.8,
+      "avg_renewable_pct": 28.93
+    }
+  ],
+  "governance_checklist": [
+    {
+      "area": "Energy Consumption Disclosure (BRSR Principle 6, Essential Indicator 1)",
+      "classification": "Statutory Sustainability Disclosure Alignment (if entity falls under BRSR mandate)",
+      "observed_evidence": "Standardized 56,769 mixed MWh/kWh meter logs; total standardized electricity = 1,189,666.1 MWh; mean renewable share = 49.7%.",
+      "readiness": "Compliant after Preprocessing",
+      "gap_or_note": "Raw telemetry contained mixed units and duplicates; mandatory automated unit conversion gate required before statutory filing."
+    },
+    {
+      "area": "Water Consumption Disclosure (BRSR Principle 6, Essential Indicator 3)",
+      "classification": "Statutory Sustainability Disclosure Alignment",
+      "observed_evidence": "Total water logged = 128,347,373.3 kL across 15 sites; 25,119 missing records imputed via site median.",
+      "readiness": "Needs Meter Telemetry Hardening",
+      "gap_or_note": "6.2% missing water values were statistically imputed; BRSR assurance requires flagging estimated vs metered volumes."
+    },
+    {
+      "area": "Scope 1 & Scope 2 GHG Emissions (BRSR Principle 6, Essential Indicator 7)",
+      "classification": "Statutory Sustainability Disclosure Alignment",
+      "observed_evidence": "Normalized Scope 1 = 37,081.9 tCO2e (diesel EF 2.68 kg/L); Scope 2 = 899,224.4 tCO2e (grid EF 0.727 kg/kWh).",
+      "readiness": "Compliant after EF Normalization",
+      "gap_or_note": "222,382 raw records carried outdated 2022-2024 grid emission factors prior to normalization."
+    },
+    {
+      "area": "Data Accuracy, Traceability & Boundary Reconciliation",
+      "classification": "Recommended Assurance & Audit Governance Practice",
+      "observed_evidence": "Removed 4,800 duplicate logs and standardized 32,439 inconsistent month timestamps.",
+      "readiness": "Implemented in Audit Pipeline",
+      "gap_or_note": "Maintain immutable lineage logs linking raw meter snapshots to normalized BRSR totals."
+    },
+    {
+      "area": "AI Model Fairness & Algorithmic Decision Governance",
+      "classification": "Recommended AI Governance Practice (Outside BRSR Scope)",
+      "observed_evidence": "Evaluated via Fairlearn, SHAP, and NIST AI RMF controls rather than SEBI BRSR.",
+      "readiness": "Audited Separately",
+      "gap_or_note": "BRSR does NOT certify or audit AI fairness. Algorithmic site prioritization requires independent Responsible AI review."
+    }
+  ]
+}

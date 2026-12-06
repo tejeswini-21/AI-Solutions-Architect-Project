@@ -1,0 +1,75 @@
+{
+  "raw_records": 1,
+  "cleaned_records": 1,
+  "duplicates_removed": 0,
+  "invalid_dates_removed": 0,
+  "inconsistent_dates_standardized": 0,
+  "mixed_mwh_converted_to_kwh": 0,
+  "missing_diesel_imputed": 0,
+  "missing_water_imputed": 0,
+  "outdated_ef_normalized": 0,
+  "outliers_capped_electricity": 0,
+  "outliers_capped_water": 0,
+  "pii_logs_anonymized": 0,
+  "raw_data_quality_score": 100.0,
+  "post_cleaning_data_quality_score": 99.5,
+  "train_records": 0,
+  "test_records": 1,
+  "category_distribution": {
+    "Low": 1
+  },
+  "thresholds": {
+    "low_max_kwh": 2200.0,
+    "medium_max_kwh": 4200.0
+  },
+  "validation_checks": {
+    "no_null_targets": true,
+    "no_negative_energy": true,
+    "all_units_standardized_kwh": true,
+    "zero_remaining_duplicates": true,
+    "temporal_leakage_prevented": false,
+    "pii_minimized": true
+  },
+  "preprocessing_decisions": [
+    {
+      "step": 1,
+      "name": "Duplicate Removal",
+      "decision": "Removed 0 duplicate records using record_id exact match."
+    },
+    {
+      "step": 2,
+      "name": "Date Standardization",
+      "decision": "Parsed 0 non-ISO dates (MM/YYYY, Mon-YYYY, YYYY/MM/DD) to YYYY-MM."
+    },
+    {
+      "step": 3,
+      "name": "Unit Standardization",
+      "decision": "Converted 0 MWh electricity & meter logs into kWh (x1,000)."
+    },
+    {
+      "step": 4,
+      "name": "Missing Value Imputation",
+      "decision": "Imputed 0 missing diesel & 0 water rows via site-level median with missingness flags."
+    },
+    {
+      "step": 5,
+      "name": "Emission Factor Normalization",
+      "decision": "Normalized 0 legacy emission factor records (2022-2024) to 2025 CEA baseline (0.727 kgCO2/kWh)."
+    },
+    {
+      "step": 6,
+      "name": "Outlier Treatment",
+      "decision": "Capped 0 extreme sensor spikes using 3.0xIQR bounds grouped by facility_type."
+    },
+    {
+      "step": 7,
+      "name": "Leakage-Free Feature Engineering",
+      "decision": "Excluded direct target columns (electricity_kwh, meter_readings, diesel, fuel, carbon_emissions) from X; engineered lagged t-1 site baselines and utilization indices."
+    },
+    {
+      "step": 8,
+      "name": "Temporal Split & PII Minimization",
+      "decision": "Split Months 1-9 (0 rows) vs Months 10-12 (1 rows); anonymized 0 operator logs."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "raw_records": 404800,
+  "base_unique_records": 400000,
+  "injected_duplicates": 4800,
+  "n_sites": 15,
+  "n_months": 12,
+  "missing_diesel_count": 34530,
+  "missing_water_count": 25119,
+  "mixed_mwh_count": 56769,
+  "outdated_ef_count": 222382,
+  "inconsistent_date_count": 32439,
+  "injected_outliers": 2400,
+  "pii_tagged_logs": 9982,
+  "dataset_path": "C:\\Users\\ramin\\Desktop\\Renewable Energy Consumption Prediction\\data\\raw_energy_dataset.parquet"
+}

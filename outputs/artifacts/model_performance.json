@@ -1,0 +1,198 @@
+{
+  "classifiers": [
+    {
+      "model_name": "Random Forest Classifier (Baseline)",
+      "train": {
+        "accuracy": 0.9404,
+        "precision_weighted": 0.9394,
+        "recall_weighted": 0.9404,
+        "f1_weighted": 0.9393,
+        "roc_auc_ovr": 0.9937
+      },
+      "test": {
+        "accuracy": 0.8885,
+        "precision_weighted": 0.8884,
+        "recall_weighted": 0.8885,
+        "f1_weighted": 0.8825,
+        "f1_macro": 0.8581,
+        "roc_auc_ovr": 0.9812,
+        "roc_auc_high_vs_rest": 0.9843,
+        "confusion_matrix": [
+          [
+            41210,
+            957,
+            0
+          ],
+          [
+            2191,
+            14177,
+            6562
+          ],
+          [
+            0,
+            1433,
+            33400
+          ]
+        ],
+        "class_labels": [
+          "Low",
+          "Medium",
+          "High"
+        ]
+      }
+    },
+    {
+      "model_name": "Logistic Regression",
+      "train": {
+        "accuracy": 0.911,
+        "precision_weighted": 0.909,
+        "recall_weighted": 0.911,
+        "f1_weighted": 0.9096,
+        "roc_auc_ovr": 0.9861
+      },
+      "test": {
+        "accuracy": 0.908,
+        "precision_weighted": 0.9058,
+        "recall_weighted": 0.908,
+        "f1_weighted": 0.9049,
+        "f1_macro": 0.8866,
+        "roc_auc_ovr": 0.9858,
+        "roc_auc_high_vs_rest": 0.9886,
+        "confusion_matrix": [
+          [
+            41654,
+            513,
+            0
+          ],
+          [
+            2599,
+            16379,
+            3952
+          ],
+          [
+            0,
+            2129,
+            32704
+          ]
+        ],
+        "class_labels": [
+          "Low",
+          "Medium",
+          "High"
+        ]
+      }
+    },
+    {
+      "model_name": "XGBoost Classifier",
+      "train": {
+        "accuracy": 0.9419,
+        "precision_weighted": 0.9412,
+        "recall_weighted": 0.9419,
+        "f1_weighted": 0.9414,
+        "roc_auc_ovr": 0.9936
+      },
+      "test": {
+        "accuracy": 0.8863,
+        "precision_weighted": 0.8868,
+        "recall_weighted": 0.8863,
+        "f1_weighted": 0.8804,
+        "f1_macro": 0.8555,
+        "roc_auc_ovr": 0.9814,
+        "roc_auc_high_vs_rest": 0.9857,
+        "confusion_matrix": [
+          [
+            40874,
+            1293,
+            0
+          ],
+          [
+            1938,
+            14061,
+            6931
+          ],
+          [
+            0,
+            1197,
+            33636
+          ]
+        ],
+        "class_labels": [
+          "Low",
+          "Medium",
+          "High"
+        ]
+      }
+    }
+  ],
+  "primary_classifier": {
+    "model_name": "Random Forest Classifier (Baseline)",
+    "train": {
+      "accuracy": 0.9404,
+      "precision_weighted": 0.9394,
+      "recall_weighted": 0.9404,
+      "f1_weighted": 0.9393,
+      "roc_auc_ovr": 0.9937
+    },
+    "test": {
+      "accuracy": 0.8885,
+      "precision_weighted": 0.8884,
+      "recall_weighted": 0.8885,
+      "f1_weighted": 0.8825,
+      "f1_macro": 0.8581,
+      "roc_auc_ovr": 0.9812,
+      "roc_auc_high_vs_rest": 0.9843,
+      "confusion_matrix": [
+        [
+          41210,
+          957,
+          0
+        ],
+        [
+          2191,
+          14177,
+          6562
+        ],
+        [
+          0,
+          1433,
+          33400
+        ]
+      ],
+      "class_labels": [
+        "Low",
+        "Medium",
+        "High"
+      ]
+    }
+  },
+  "regressor": {
+    "model_name": "Random Forest Regressor (kWh)",
+    "target": "target_monthly_energy_kwh",
+    "train": {
+      "mae_kwh": 163.36,
+      "rmse_kwh": 255.55,
+      "r2": 0.9806
+    },
+    "test": {
+      "mae_kwh": 264.31,
+      "rmse_kwh": 377.3,
+      "r2": 0.9493
+    }
+  },
+  "train_size": 300070,
+  "test_size": 99930,
+  "leakage_guard": {
+    "temporal_split": "Months 1-9 (Train) / Months 10-12 (Test)",
+    "excluded_direct_target_columns": [
+      "electricity_consumption",
+      "electricity_kwh",
+      "meter_readings",
+      "meter_readings_kwh",
+      "diesel_generator_consumption",
+      "fuel_consumption",
+      "carbon_emissions",
+      "normalized_total_emissions_kg",
+      "target_monthly_energy_kwh"
+    ]
+  }
+}

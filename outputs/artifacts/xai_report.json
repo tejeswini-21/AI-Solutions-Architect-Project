@@ -1,0 +1,3488 @@
+{
+  "global_feature_importance": [
+    {
+      "base_feature": "prev_month_site_avg_kwh",
+      "mean_abs_shap": 0.08194464674025674,
+      "importance_pct": 15.27,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "prev_month_site_elec_kwh",
+      "mean_abs_shap": 0.07280443527668849,
+      "importance_pct": 13.56,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "prev_month_site_fuel_l",
+      "mean_abs_shap": 0.07020070206756993,
+      "importance_pct": 13.08,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "utilization_hours_index",
+      "mean_abs_shap": 0.06403245248363489,
+      "importance_pct": 11.93,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "production_volume",
+      "mean_abs_shap": 0.05511493067478906,
+      "importance_pct": 10.27,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "non_renewable_share",
+      "mean_abs_shap": 0.02793934018901184,
+      "importance_pct": 5.21,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "operational_hours",
+      "mean_abs_shap": 0.027543549258885355,
+      "importance_pct": 5.13,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "region",
+      "mean_abs_shap": 0.025094066725708707,
+      "importance_pct": 4.68,
+      "is_sensitive_or_proxy": true
+    },
+    {
+      "base_feature": "renewable_energy_contribution",
+      "mean_abs_shap": 0.02444661657259151,
+      "importance_pct": 4.55,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "facility_type",
+      "mean_abs_shap": 0.020735883061156254,
+      "importance_pct": 3.86,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "month_num",
+      "mean_abs_shap": 0.01830033105670126,
+      "importance_pct": 3.41,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "equipment_utilization",
+      "mean_abs_shap": 0.0182822487739462,
+      "importance_pct": 3.41,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "site_location_category",
+      "mean_abs_shap": 0.01271017767007897,
+      "importance_pct": 2.37,
+      "is_sensitive_or_proxy": true
+    },
+    {
+      "base_feature": "water_per_unit_prod",
+      "mean_abs_shap": 0.009145505806199845,
+      "importance_pct": 1.7,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "water_consumption",
+      "mean_abs_shap": 0.00642603223149637,
+      "importance_pct": 1.2,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "age_group",
+      "mean_abs_shap": 0.0007345553168648321,
+      "importance_pct": 0.14,
+      "is_sensitive_or_proxy": true
+    },
+    {
+      "base_feature": "preferred_language",
+      "mean_abs_shap": 0.0006291578634110743,
+      "importance_pct": 0.12,
+      "is_sensitive_or_proxy": true
+    },
+    {
+      "base_feature": "gender",
+      "mean_abs_shap": 0.00037461780923938676,
+      "importance_pct": 0.07,
+      "is_sensitive_or_proxy": true
+    },
+    {
+      "base_feature": "diesel_missing_flag",
+      "mean_abs_shap": 0.00022805451327931575,
+      "importance_pct": 0.04,
+      "is_sensitive_or_proxy": false
+    },
+    {
+      "base_feature": "water_missing_flag",
+      "mean_abs_shap": 5.8875686965104574e-05,
+      "importance_pct": 0.01,
+      "is_sensitive_or_proxy": false
+    }
+  ],
+  "dependence_data": {
+    "operational_hours": [
+      {
+        "feature_value": 548.18,
+        "shap_value": 0.0243
+      },
+      {
+        "feature_value": 587.51,
+        "shap_value": 0.0295
+      },
+      {
+        "feature_value": 561.03,
+        "shap_value": 0.0263
+      },
+      {
+        "feature_value": 374.95,
+        "shap_value": -0.0769
+      },
+      {
+        "feature_value": 540.11,
+        "shap_value": 0.0113
+      },
+      {
+        "feature_value": 610.81,
+        "shap_value": 0.0429
+      },
+      {
+        "feature_value": 524.04,
+        "shap_value": 0.014
+      },
+      {
+        "feature_value": 443.81,
+        "shap_value": -0.0591
+      },
+      {
+        "feature_value": 552.11,
+        "shap_value": 0.0241
+      },
+      {
+        "feature_value": 476.88,
+        "shap_value": -0.0245
+      },
+      {
+        "feature_value": 302.51,
+        "shap_value": -0.0259
+      },
+      {
+        "feature_value": 390.21,
+        "shap_value": -0.0268
+      },
+      {
+        "feature_value": 458.01,
+        "shap_value": -0.0166
+      },
+      {
+        "feature_value": 478.14,
+        "shap_value": -0.0024
+      },
+      {
+        "feature_value": 385.93,
+        "shap_value": -0.0234
+      },
+      {
+        "feature_value": 309.96,
+        "shap_value": -0.0249
+      },
+      {
+        "feature_value": 372.45,
+        "shap_value": -0.0252
+      },
+      {
+        "feature_value": 462.54,
+        "shap_value": -0.0164
+      },
+      {
+        "feature_value": 300.24,
+        "shap_value": -0.0252
+      },
+      {
+        "feature_value": 427.02,
+        "shap_value": -0.0249
+      },
+      {
+        "feature_value": 350.17,
+        "shap_value": -0.0251
+      },
+      {
+        "feature_value": 425.08,
+        "shap_value": -0.024
+      },
+      {
+        "feature_value": 471.57,
+        "shap_value": -0.004
+      },
+      {
+        "feature_value": 390.04,
+        "shap_value": -0.0241
+      },
+      {
+        "feature_value": 449.03,
+        "shap_value": -0.0183
+      },
+      {
+        "feature_value": 400.57,
+        "shap_value": -0.0238
+      },
+      {
+        "feature_value": 331.15,
+        "shap_value": -0.0254
+      },
+      {
+        "feature_value": 386.18,
+        "shap_value": -0.0277
+      },
+      {
+        "feature_value": 331.46,
+        "shap_value": -0.0247
+      },
+      {
+        "feature_value": 547.8,
+        "shap_value": 0.0093
+      },
+      {
+        "feature_value": 433.45,
+        "shap_value": -0.0225
+      },
+      {
+        "feature_value": 383.49,
+        "shap_value": -0.0216
+      },
+      {
+        "feature_value": 358.21,
+        "shap_value": -0.0219
+      },
+      {
+        "feature_value": 378.92,
+        "shap_value": -0.026
+      },
+      {
+        "feature_value": 206.27,
+        "shap_value": -0.0223
+      },
+      {
+        "feature_value": 402.19,
+        "shap_value": -0.0241
+      },
+      {
+        "feature_value": 393.98,
+        "shap_value": -0.0211
+      },
+      {
+        "feature_value": 350.2,
+        "shap_value": -0.023
+      },
+      {
+        "feature_value": 437.46,
+        "shap_value": -0.0191
+      },
+      {
+        "feature_value": 271.78,
+        "shap_value": -0.0226
+      },
+      {
+        "feature_value": 692.58,
+        "shap_value": 0.0372
+      },
+      {
+        "feature_value": 636.61,
+        "shap_value": 0.0304
+      },
+      {
+        "feature_value": 613.52,
+        "shap_value": 0.0321
+      },
+      {
+        "feature_value": 526.03,
+        "shap_value": 0.0132
+      },
+      {
+        "feature_value": 551.6,
+        "shap_value": 0.0202
+      },
+      {
+        "feature_value": 476.94,
+        "shap_value": -0.0057
+      },
+      {
+        "feature_value": 462.8,
+        "shap_value": -0.0255
+      },
+      {
+        "feature_value": 626.0,
+        "shap_value": 0.0434
+      },
+      {
+        "feature_value": 374.02,
+        "shap_value": -0.0839
+      },
+      {
+        "feature_value": 592.57,
+        "shap_value": 0.0379
+      },
+      {
+        "feature_value": 548.76,
+        "shap_value": 0.0254
+      },
+      {
+        "feature_value": 556.2,
+        "shap_value": 0.0062
+      },
+      {
+        "feature_value": 493.4,
+        "shap_value": -0.0055
+      },
+      {
+        "feature_value": 619.29,
+        "shap_value": 0.053
+      },
+      {
+        "feature_value": 583.93,
+        "shap_value": 0.0321
+      },
+      {
+        "feature_value": 414.8,
+        "shap_value": -0.0501
+      },
+      {
+        "feature_value": 511.0,
+        "shap_value": 0.0096
+      },
+      {
+        "feature_value": 586.37,
+        "shap_value": 0.0397
+      },
+      {
+        "feature_value": 530.17,
+        "shap_value": 0.0213
+      },
+      {
+        "feature_value": 465.2,
+        "shap_value": -0.0617
+      },
+      {
+        "feature_value": 415.43,
+        "shap_value": -0.0256
+      },
+      {
+        "feature_value": 557.55,
+        "shap_value": 0.0125
+      },
+      {
+        "feature_value": 366.46,
+        "shap_value": -0.0249
+      },
+      {
+        "feature_value": 258.78,
+        "shap_value": -0.0262
+      },
+      {
+        "feature_value": 347.86,
+        "shap_value": -0.0237
+      },
+      {
+        "feature_value": 432.47,
+        "shap_value": -0.0257
+      },
+      {
+        "feature_value": 376.99,
+        "shap_value": -0.024
+      },
+      {
+        "feature_value": 440.93,
+        "shap_value": -0.0222
+      },
+      {
+        "feature_value": 373.04,
+        "shap_value": -0.0245
+      },
+      {
+        "feature_value": 406.12,
+        "shap_value": -0.0237
+      },
+      {
+        "feature_value": 397.4,
+        "shap_value": -0.0253
+      },
+      {
+        "feature_value": 395.12,
+        "shap_value": -0.0245
+      },
+      {
+        "feature_value": 385.29,
+        "shap_value": -0.0223
+      },
+      {
+        "feature_value": 381.81,
+        "shap_value": -0.0227
+      },
+      {
+        "feature_value": 455.78,
+        "shap_value": -0.0162
+      },
+      {
+        "feature_value": 425.72,
+        "shap_value": -0.0215
+      },
+      {
+        "feature_value": 411.38,
+        "shap_value": -0.0278
+      },
+      {
+        "feature_value": 372.54,
+        "shap_value": -0.0251
+      },
+      {
+        "feature_value": 365.02,
+        "shap_value": -0.0274
+      },
+      {
+        "feature_value": 491.67,
+        "shap_value": -0.0025
+      },
+      {
+        "feature_value": 628.99,
+        "shap_value": 0.0578
+      },
+      {
+        "feature_value": 588.38,
+        "shap_value": 0.0397
+      },
+      {
+        "feature_value": 435.94,
+        "shap_value": -0.0537
+      },
+      {
+        "feature_value": 512.84,
+        "shap_value": 0.0083
+      },
+      {
+        "feature_value": 457.0,
+        "shap_value": -0.0623
+      },
+      {
+        "feature_value": 472.76,
+        "shap_value": -0.0277
+      },
+      {
+        "feature_value": 521.72,
+        "shap_value": 0.015
+      },
+      {
+        "feature_value": 476.78,
+        "shap_value": -0.0166
+      },
+      {
+        "feature_value": 507.4,
+        "shap_value": 0.0073
+      },
+      {
+        "feature_value": 544.6,
+        "shap_value": 0.0134
+      },
+      {
+        "feature_value": 571.12,
+        "shap_value": 0.0358
+      },
+      {
+        "feature_value": 495.46,
+        "shap_value": -0.0178
+      },
+      {
+        "feature_value": 571.13,
+        "shap_value": 0.0291
+      },
+      {
+        "feature_value": 681.52,
+        "shap_value": 0.0528
+      },
+      {
+        "feature_value": 614.69,
+        "shap_value": 0.0576
+      },
+      {
+        "feature_value": 632.45,
+        "shap_value": 0.056
+      },
+      {
+        "feature_value": 647.78,
+        "shap_value": 0.0642
+      },
+      {
+        "feature_value": 469.54,
+        "shap_value": -0.0314
+      },
+      {
+        "feature_value": 569.14,
+        "shap_value": 0.037
+      },
+      {
+        "feature_value": 588.19,
+        "shap_value": 0.0465
+      },
+      {
+        "feature_value": 308.46,
+        "shap_value": -0.0235
+      },
+      {
+        "feature_value": 468.25,
+        "shap_value": -0.0047
+      },
+      {
+        "feature_value": 455.87,
+        "shap_value": -0.0157
+      },
+      {
+        "feature_value": 461.33,
+        "shap_value": -0.0152
+      },
+      {
+        "feature_value": 385.83,
+        "shap_value": -0.0237
+      },
+      {
+        "feature_value": 557.59,
+        "shap_value": 0.0095
+      },
+      {
+        "feature_value": 295.14,
+        "shap_value": -0.0227
+      },
+      {
+        "feature_value": 399.07,
+        "shap_value": -0.0219
+      },
+      {
+        "feature_value": 342.92,
+        "shap_value": -0.0225
+      },
+      {
+        "feature_value": 368.28,
+        "shap_value": -0.0243
+      },
+      {
+        "feature_value": 585.04,
+        "shap_value": 0.0252
+      },
+      {
+        "feature_value": 545.34,
+        "shap_value": 0.0244
+      },
+      {
+        "feature_value": 651.32,
+        "shap_value": 0.0345
+      },
+      {
+        "feature_value": 411.72,
+        "shap_value": -0.0516
+      },
+      {
+        "feature_value": 551.09,
+        "shap_value": 0.0215
+      },
+      {
+        "feature_value": 573.75,
+        "shap_value": 0.0226
+      },
+      {
+        "feature_value": 404.09,
+        "shap_value": -0.0465
+      },
+      {
+        "feature_value": 542.44,
+        "shap_value": 0.0176
+      },
+      {
+        "feature_value": 619.89,
+        "shap_value": 0.0324
+      },
+      {
+        "feature_value": 396.86,
+        "shap_value": -0.0468
+      },
+      {
+        "feature_value": 464.09,
+        "shap_value": -0.0404
+      },
+      {
+        "feature_value": 556.16,
+        "shap_value": 0.0153
+      },
+      {
+        "feature_value": 636.28,
+        "shap_value": 0.0437
+      },
+      {
+        "feature_value": 468.31,
+        "shap_value": -0.0211
+      },
+      {
+        "feature_value": 478.78,
+        "shap_value": -0.0237
+      },
+      {
+        "feature_value": 448.38,
+        "shap_value": -0.0437
+      },
+      {
+        "feature_value": 563.32,
+        "shap_value": 0.0285
+      },
+      {
+        "feature_value": 490.74,
+        "shap_value": -0.0213
+      },
+      {
+        "feature_value": 505.14,
+        "shap_value": -0.0103
+      },
+      {
+        "feature_value": 432.49,
+        "shap_value": -0.0676
+      },
+      {
+        "feature_value": 288.4,
+        "shap_value": -0.0221
+      },
+      {
+        "feature_value": 288.14,
+        "shap_value": -0.0233
+      },
+      {
+        "feature_value": 357.72,
+        "shap_value": -0.0214
+      },
+      {
+        "feature_value": 332.99,
+        "shap_value": -0.0269
+      },
+      {
+        "feature_value": 391.53,
+        "shap_value": -0.0227
+      },
+      {
+        "feature_value": 274.4,
+        "shap_value": -0.0214
+      },
+      {
+        "feature_value": 329.28,
+        "shap_value": -0.0224
+      },
+      {
+        "feature_value": 393.49,
+        "shap_value": -0.0212
+      },
+      {
+        "feature_value": 394.56,
+        "shap_value": -0.022
+      },
+      {
+        "feature_value": 407.08,
+        "shap_value": -0.0206
+      },
+      {
+        "feature_value": 532.54,
+        "shap_value": 0.0197
+      },
+      {
+        "feature_value": 534.02,
+        "shap_value": 0.0167
+      },
+      {
+        "feature_value": 572.03,
+        "shap_value": 0.0316
+      },
+      {
+        "feature_value": 660.34,
+        "shap_value": 0.0491
+      },
+      {
+        "feature_value": 619.92,
+        "shap_value": 0.0395
+      },
+      {
+        "feature_value": 552.63,
+        "shap_value": 0.0256
+      },
+      {
+        "feature_value": 542.28,
+        "shap_value": 0.0184
+      },
+      {
+        "feature_value": 646.74,
+        "shap_value": 0.0338
+      },
+      {
+        "feature_value": 449.75,
+        "shap_value": -0.055
+      },
+      {
+        "feature_value": 522.75,
+        "shap_value": 0.009
+      }
+    ],
+    "equipment_utilization": [
+      {
+        "feature_value": 0.81,
+        "shap_value": 0.02
+      },
+      {
+        "feature_value": 0.819,
+        "shap_value": 0.017
+      },
+      {
+        "feature_value": 0.693,
+        "shap_value": -0.0201
+      },
+      {
+        "feature_value": 0.758,
+        "shap_value": 0.0131
+      },
+      {
+        "feature_value": 0.777,
+        "shap_value": 0.007
+      },
+      {
+        "feature_value": 0.689,
+        "shap_value": -0.0196
+      },
+      {
+        "feature_value": 0.526,
+        "shap_value": -0.0475
+      },
+      {
+        "feature_value": 0.765,
+        "shap_value": 0.0043
+      },
+      {
+        "feature_value": 0.99,
+        "shap_value": 0.0385
+      },
+      {
+        "feature_value": 0.98,
+        "shap_value": 0.0479
+      },
+      {
+        "feature_value": 0.577,
+        "shap_value": -0.0143
+      },
+      {
+        "feature_value": 0.535,
+        "shap_value": -0.016
+      },
+      {
+        "feature_value": 0.533,
+        "shap_value": -0.016
+      },
+      {
+        "feature_value": 0.829,
+        "shap_value": 0.0112
+      },
+      {
+        "feature_value": 0.463,
+        "shap_value": -0.0148
+      },
+      {
+        "feature_value": 0.511,
+        "shap_value": -0.0149
+      },
+      {
+        "feature_value": 0.599,
+        "shap_value": -0.014
+      },
+      {
+        "feature_value": 0.534,
+        "shap_value": -0.0161
+      },
+      {
+        "feature_value": 0.549,
+        "shap_value": -0.0146
+      },
+      {
+        "feature_value": 0.839,
+        "shap_value": 0.0084
+      },
+      {
+        "feature_value": 0.601,
+        "shap_value": -0.013
+      },
+      {
+        "feature_value": 0.772,
+        "shap_value": 0.0029
+      },
+      {
+        "feature_value": 0.657,
+        "shap_value": -0.0102
+      },
+      {
+        "feature_value": 0.66,
+        "shap_value": -0.0083
+      },
+      {
+        "feature_value": 0.67,
+        "shap_value": -0.0077
+      },
+      {
+        "feature_value": 0.566,
+        "shap_value": -0.0138
+      },
+      {
+        "feature_value": 0.642,
+        "shap_value": -0.0105
+      },
+      {
+        "feature_value": 0.697,
+        "shap_value": -0.0064
+      },
+      {
+        "feature_value": 0.568,
+        "shap_value": -0.0137
+      },
+      {
+        "feature_value": 0.689,
+        "shap_value": -0.0077
+      },
+      {
+        "feature_value": 0.668,
+        "shap_value": -0.0087
+      },
+      {
+        "feature_value": 0.642,
+        "shap_value": -0.0096
+      },
+      {
+        "feature_value": 0.339,
+        "shap_value": -0.0136
+      },
+      {
+        "feature_value": 0.931,
+        "shap_value": 0.0118
+      },
+      {
+        "feature_value": 0.414,
+        "shap_value": -0.0135
+      },
+      {
+        "feature_value": 0.644,
+        "shap_value": -0.011
+      },
+      {
+        "feature_value": 0.542,
+        "shap_value": -0.013
+      },
+      {
+        "feature_value": 0.763,
+        "shap_value": 0.0018
+      },
+      {
+        "feature_value": 0.635,
+        "shap_value": -0.0098
+      },
+      {
+        "feature_value": 0.595,
+        "shap_value": -0.0118
+      },
+      {
+        "feature_value": 0.712,
+        "shap_value": -0.0007
+      },
+      {
+        "feature_value": 0.819,
+        "shap_value": 0.0138
+      },
+      {
+        "feature_value": 0.868,
+        "shap_value": 0.0187
+      },
+      {
+        "feature_value": 0.99,
+        "shap_value": 0.0216
+      },
+      {
+        "feature_value": 0.78,
+        "shap_value": 0.0119
+      },
+      {
+        "feature_value": 0.761,
+        "shap_value": 0.0079
+      },
+      {
+        "feature_value": 0.725,
+        "shap_value": 0.0033
+      },
+      {
+        "feature_value": 0.69,
+        "shap_value": -0.0149
+      },
+      {
+        "feature_value": 0.594,
+        "shap_value": -0.0517
+      },
+      {
+        "feature_value": 0.915,
+        "shap_value": 0.0301
+      },
+      {
+        "feature_value": 0.776,
+        "shap_value": 0.0123
+      },
+      {
+        "feature_value": 0.67,
+        "shap_value": -0.0388
+      },
+      {
+        "feature_value": 0.693,
+        "shap_value": -0.0106
+      },
+      {
+        "feature_value": 0.604,
+        "shap_value": -0.0481
+      },
+      {
+        "feature_value": 0.653,
+        "shap_value": -0.018
+      },
+      {
+        "feature_value": 0.896,
+        "shap_value": 0.0258
+      },
+      {
+        "feature_value": 0.582,
+        "shap_value": -0.0344
+      },
+      {
+        "feature_value": 0.603,
+        "shap_value": -0.0459
+      },
+      {
+        "feature_value": 0.64,
+        "shap_value": -0.0218
+      },
+      {
+        "feature_value": 0.516,
+        "shap_value": -0.0707
+      },
+      {
+        "feature_value": 0.725,
+        "shap_value": -0.0015
+      },
+      {
+        "feature_value": 0.527,
+        "shap_value": -0.0206
+      },
+      {
+        "feature_value": 0.625,
+        "shap_value": -0.012
+      },
+      {
+        "feature_value": 0.547,
+        "shap_value": -0.0153
+      },
+      {
+        "feature_value": 0.546,
+        "shap_value": -0.0139
+      },
+      {
+        "feature_value": 0.568,
+        "shap_value": -0.0157
+      },
+      {
+        "feature_value": 0.413,
+        "shap_value": -0.0152
+      },
+      {
+        "feature_value": 0.75,
+        "shap_value": 0.0002
+      },
+      {
+        "feature_value": 0.576,
+        "shap_value": -0.0138
+      },
+      {
+        "feature_value": 0.513,
+        "shap_value": -0.0152
+      },
+      {
+        "feature_value": 0.75,
+        "shap_value": 0.0005
+      },
+      {
+        "feature_value": 0.806,
+        "shap_value": 0.0053
+      },
+      {
+        "feature_value": 0.642,
+        "shap_value": -0.0099
+      },
+      {
+        "feature_value": 0.593,
+        "shap_value": -0.0127
+      },
+      {
+        "feature_value": 0.483,
+        "shap_value": -0.0152
+      },
+      {
+        "feature_value": 0.734,
+        "shap_value": -0.0006
+      },
+      {
+        "feature_value": 0.811,
+        "shap_value": 0.0073
+      },
+      {
+        "feature_value": 0.714,
+        "shap_value": -0.0028
+      },
+      {
+        "feature_value": 0.684,
+        "shap_value": -0.0081
+      },
+      {
+        "feature_value": 0.746,
+        "shap_value": -0.0001
+      },
+      {
+        "feature_value": 0.761,
+        "shap_value": 0.0131
+      },
+      {
+        "feature_value": 0.619,
+        "shap_value": -0.0333
+      },
+      {
+        "feature_value": 0.681,
+        "shap_value": -0.0219
+      },
+      {
+        "feature_value": 0.613,
+        "shap_value": -0.0289
+      },
+      {
+        "feature_value": 0.731,
+        "shap_value": -0.001
+      },
+      {
+        "feature_value": 0.678,
+        "shap_value": -0.0298
+      },
+      {
+        "feature_value": 0.701,
+        "shap_value": -0.0157
+      },
+      {
+        "feature_value": 0.895,
+        "shap_value": 0.0319
+      },
+      {
+        "feature_value": 0.793,
+        "shap_value": 0.0155
+      },
+      {
+        "feature_value": 0.704,
+        "shap_value": -0.0232
+      },
+      {
+        "feature_value": 0.829,
+        "shap_value": 0.0298
+      },
+      {
+        "feature_value": 0.559,
+        "shap_value": -0.0529
+      },
+      {
+        "feature_value": 0.545,
+        "shap_value": -0.0586
+      },
+      {
+        "feature_value": 0.865,
+        "shap_value": 0.0251
+      },
+      {
+        "feature_value": 0.864,
+        "shap_value": 0.0375
+      },
+      {
+        "feature_value": 0.572,
+        "shap_value": -0.0433
+      },
+      {
+        "feature_value": 0.761,
+        "shap_value": 0.0104
+      },
+      {
+        "feature_value": 0.626,
+        "shap_value": -0.0379
+      },
+      {
+        "feature_value": 0.634,
+        "shap_value": -0.0281
+      },
+      {
+        "feature_value": 0.835,
+        "shap_value": 0.034
+      },
+      {
+        "feature_value": 0.611,
+        "shap_value": -0.0123
+      },
+      {
+        "feature_value": 0.475,
+        "shap_value": -0.0164
+      },
+      {
+        "feature_value": 0.406,
+        "shap_value": -0.0157
+      },
+      {
+        "feature_value": 0.67,
+        "shap_value": -0.0072
+      },
+      {
+        "feature_value": 0.732,
+        "shap_value": -0.0005
+      },
+      {
+        "feature_value": 0.533,
+        "shap_value": -0.016
+      },
+      {
+        "feature_value": 0.441,
+        "shap_value": -0.0143
+      },
+      {
+        "feature_value": 0.328,
+        "shap_value": -0.0148
+      },
+      {
+        "feature_value": 0.519,
+        "shap_value": -0.0138
+      },
+      {
+        "feature_value": 0.682,
+        "shap_value": -0.0069
+      },
+      {
+        "feature_value": 0.882,
+        "shap_value": 0.0159
+      },
+      {
+        "feature_value": 0.99,
+        "shap_value": 0.0311
+      },
+      {
+        "feature_value": 0.814,
+        "shap_value": 0.0154
+      },
+      {
+        "feature_value": 0.933,
+        "shap_value": 0.0238
+      },
+      {
+        "feature_value": 0.739,
+        "shap_value": 0.0057
+      },
+      {
+        "feature_value": 0.99,
+        "shap_value": 0.0173
+      },
+      {
+        "feature_value": 0.738,
+        "shap_value": 0.0041
+      },
+      {
+        "feature_value": 0.746,
+        "shap_value": 0.0046
+      },
+      {
+        "feature_value": 0.656,
+        "shap_value": -0.0147
+      },
+      {
+        "feature_value": 0.767,
+        "shap_value": 0.0118
+      },
+      {
+        "feature_value": 0.852,
+        "shap_value": 0.0263
+      },
+      {
+        "feature_value": 0.505,
+        "shap_value": -0.0386
+      },
+      {
+        "feature_value": 0.729,
+        "shap_value": -0.0101
+      },
+      {
+        "feature_value": 0.907,
+        "shap_value": 0.0333
+      },
+      {
+        "feature_value": 0.756,
+        "shap_value": -0.0004
+      },
+      {
+        "feature_value": 0.921,
+        "shap_value": 0.03
+      },
+      {
+        "feature_value": 0.559,
+        "shap_value": -0.0523
+      },
+      {
+        "feature_value": 0.879,
+        "shap_value": 0.0302
+      },
+      {
+        "feature_value": 0.809,
+        "shap_value": 0.0083
+      },
+      {
+        "feature_value": 0.774,
+        "shap_value": 0.0088
+      },
+      {
+        "feature_value": 0.54,
+        "shap_value": -0.0129
+      },
+      {
+        "feature_value": 0.76,
+        "shap_value": 0.0018
+      },
+      {
+        "feature_value": 0.543,
+        "shap_value": -0.0129
+      },
+      {
+        "feature_value": 0.857,
+        "shap_value": 0.0088
+      },
+      {
+        "feature_value": 0.823,
+        "shap_value": 0.006
+      },
+      {
+        "feature_value": 0.519,
+        "shap_value": -0.0126
+      },
+      {
+        "feature_value": 0.633,
+        "shap_value": -0.01
+      },
+      {
+        "feature_value": 0.6,
+        "shap_value": -0.012
+      },
+      {
+        "feature_value": 0.729,
+        "shap_value": -0.0007
+      },
+      {
+        "feature_value": 0.606,
+        "shap_value": -0.0117
+      },
+      {
+        "feature_value": 0.899,
+        "shap_value": 0.03
+      },
+      {
+        "feature_value": 0.816,
+        "shap_value": 0.0224
+      },
+      {
+        "feature_value": 0.99,
+        "shap_value": 0.025
+      },
+      {
+        "feature_value": 0.61,
+        "shap_value": -0.036
+      },
+      {
+        "feature_value": 0.705,
+        "shap_value": -0.0044
+      },
+      {
+        "feature_value": 0.624,
+        "shap_value": -0.0342
+      },
+      {
+        "feature_value": 0.513,
+        "shap_value": -0.0619
+      },
+      {
+        "feature_value": 0.762,
+        "shap_value": 0.0073
+      },
+      {
+        "feature_value": 0.931,
+        "shap_value": 0.0377
+      },
+      {
+        "feature_value": 0.593,
+        "shap_value": -0.0606
+      }
+    ],
+    "prev_month_site_avg_kwh": [
+      {
+        "feature_value": 4238.095,
+        "shap_value": 0.031
+      },
+      {
+        "feature_value": 4431.487,
+        "shap_value": 0.1136
+      },
+      {
+        "feature_value": 4807.638,
+        "shap_value": 0.1235
+      },
+      {
+        "feature_value": 4431.487,
+        "shap_value": 0.1081
+      },
+      {
+        "feature_value": 4238.095,
+        "shap_value": 0.0061
+      },
+      {
+        "feature_value": 4431.487,
+        "shap_value": 0.1169
+      },
+      {
+        "feature_value": 4431.487,
+        "shap_value": 0.1071
+      },
+      {
+        "feature_value": 4238.095,
+        "shap_value": -0.0387
+      },
+      {
+        "feature_value": 4807.638,
+        "shap_value": 0.1166
+      },
+      {
+        "feature_value": 4807.638,
+        "shap_value": 0.1225
+      },
+      {
+        "feature_value": 1107.783,
+        "shap_value": -0.0691
+      },
+      {
+        "feature_value": 1244.046,
+        "shap_value": -0.0737
+      },
+      {
+        "feature_value": 1107.783,
+        "shap_value": -0.069
+      },
+      {
+        "feature_value": 1244.046,
+        "shap_value": -0.1076
+      },
+      {
+        "feature_value": 1107.783,
+        "shap_value": -0.0638
+      },
+      {
+        "feature_value": 1107.783,
+        "shap_value": -0.0668
+      },
+      {
+        "feature_value": 1149.808,
+        "shap_value": -0.069
+      },
+      {
+        "feature_value": 1149.808,
+        "shap_value": -0.0689
+      },
+      {
+        "feature_value": 1244.046,
+        "shap_value": -0.0674
+      },
+      {
+        "feature_value": 1149.808,
+        "shap_value": -0.0817
+      },
+      {
+        "feature_value": 2101.794,
+        "shap_value": -0.0675
+      },
+      {
+        "feature_value": 2101.794,
+        "shap_value": -0.0755
+      },
+      {
+        "feature_value": 2101.794,
+        "shap_value": -0.0737
+      },
+      {
+        "feature_value": 2017.479,
+        "shap_value": -0.0683
+      },
+      {
+        "feature_value": 2101.794,
+        "shap_value": -0.0686
+      },
+      {
+        "feature_value": 2101.794,
+        "shap_value": -0.0679
+      },
+      {
+        "feature_value": 2017.479,
+        "shap_value": -0.0683
+      },
+      {
+        "feature_value": 2101.794,
+        "shap_value": -0.0792
+      },
+      {
+        "feature_value": 2017.479,
+        "shap_value": -0.0675
+      },
+      {
+        "feature_value": 2285.228,
+        "shap_value": -0.0797
+      },
+      {
+        "feature_value": 1942.104,
+        "shap_value": -0.0694
+      },
+      {
+        "feature_value": 1795.19,
+        "shap_value": -0.0593
+      },
+      {
+        "feature_value": 1795.19,
+        "shap_value": -0.0592
+      },
+      {
+        "feature_value": 1795.19,
+        "shap_value": -0.0805
+      },
+      {
+        "feature_value": 1795.19,
+        "shap_value": -0.0589
+      },
+      {
+        "feature_value": 1718.698,
+        "shap_value": -0.0696
+      },
+      {
+        "feature_value": 1718.698,
+        "shap_value": -0.0597
+      },
+      {
+        "feature_value": 1718.698,
+        "shap_value": -0.0612
+      },
+      {
+        "feature_value": 1718.698,
+        "shap_value": -0.0614
+      },
+      {
+        "feature_value": 1795.19,
+        "shap_value": -0.0593
+      },
+      {
+        "feature_value": 5775.569,
+        "shap_value": 0.1185
+      },
+      {
+        "feature_value": 5226.072,
+        "shap_value": 0.1174
+      },
+      {
+        "feature_value": 5775.569,
+        "shap_value": 0.1149
+      },
+      {
+        "feature_value": 5775.569,
+        "shap_value": 0.1188
+      },
+      {
+        "feature_value": 5775.569,
+        "shap_value": 0.1326
+      },
+      {
+        "feature_value": 5226.072,
+        "shap_value": 0.1298
+      },
+      {
+        "feature_value": 5775.569,
+        "shap_value": 0.1332
+      },
+      {
+        "feature_value": 5022.164,
+        "shap_value": 0.1379
+      },
+      {
+        "feature_value": 5226.072,
+        "shap_value": 0.1099
+      },
+      {
+        "feature_value": 5022.164,
+        "shap_value": 0.1259
+      },
+      {
+        "feature_value": 4813.816,
+        "shap_value": 0.1198
+      },
+      {
+        "feature_value": 4813.816,
+        "shap_value": 0.1112
+      },
+      {
+        "feature_value": 4813.816,
+        "shap_value": 0.1206
+      },
+      {
+        "feature_value": 4607.145,
+        "shap_value": 0.1111
+      },
+      {
+        "feature_value": 4813.816,
+        "shap_value": 0.1192
+      },
+      {
+        "feature_value": 4813.816,
+        "shap_value": 0.1291
+      },
+      {
+        "feature_value": 5245.98,
+        "shap_value": 0.1279
+      },
+      {
+        "feature_value": 4607.145,
+        "shap_value": 0.0992
+      },
+      {
+        "feature_value": 4813.816,
+        "shap_value": 0.1238
+      },
+      {
+        "feature_value": 4607.145,
+        "shap_value": 0.0794
+      },
+      {
+        "feature_value": 1062.121,
+        "shap_value": -0.079
+      },
+      {
+        "feature_value": 1113.521,
+        "shap_value": -0.0946
+      },
+      {
+        "feature_value": 1210.142,
+        "shap_value": -0.0671
+      },
+      {
+        "feature_value": 1062.121,
+        "shap_value": -0.0703
+      },
+      {
+        "feature_value": 1210.142,
+        "shap_value": -0.0635
+      },
+      {
+        "feature_value": 1210.142,
+        "shap_value": -0.075
+      },
+      {
+        "feature_value": 1210.142,
+        "shap_value": -0.0665
+      },
+      {
+        "feature_value": 1062.121,
+        "shap_value": -0.0768
+      },
+      {
+        "feature_value": 1113.521,
+        "shap_value": -0.0673
+      },
+      {
+        "feature_value": 1113.521,
+        "shap_value": -0.0683
+      },
+      {
+        "feature_value": 2071.085,
+        "shap_value": -0.0762
+      },
+      {
+        "feature_value": 2071.085,
+        "shap_value": -0.0705
+      },
+      {
+        "feature_value": 1916.203,
+        "shap_value": -0.0619
+      },
+      {
+        "feature_value": 2071.085,
+        "shap_value": -0.0619
+      },
+      {
+        "feature_value": 1916.203,
+        "shap_value": -0.0626
+      },
+      {
+        "feature_value": 1851.536,
+        "shap_value": -0.0656
+      },
+      {
+        "feature_value": 1851.536,
+        "shap_value": -0.0875
+      },
+      {
+        "feature_value": 1851.536,
+        "shap_value": -0.0663
+      },
+      {
+        "feature_value": 1916.203,
+        "shap_value": -0.0718
+      },
+      {
+        "feature_value": 1916.203,
+        "shap_value": -0.0869
+      },
+      {
+        "feature_value": 4966.448,
+        "shap_value": 0.1161
+      },
+      {
+        "feature_value": 4966.448,
+        "shap_value": 0.1152
+      },
+      {
+        "feature_value": 4966.448,
+        "shap_value": 0.0939
+      },
+      {
+        "feature_value": 4966.448,
+        "shap_value": 0.118
+      },
+      {
+        "feature_value": 4379.46,
+        "shap_value": -0.02
+      },
+      {
+        "feature_value": 4568.021,
+        "shap_value": 0.1042
+      },
+      {
+        "feature_value": 4568.021,
+        "shap_value": 0.1211
+      },
+      {
+        "feature_value": 4568.021,
+        "shap_value": 0.1166
+      },
+      {
+        "feature_value": 4568.021,
+        "shap_value": 0.1173
+      },
+      {
+        "feature_value": 4379.46,
+        "shap_value": -0.032
+      },
+      {
+        "feature_value": 4134.185,
+        "shap_value": 0.0337
+      },
+      {
+        "feature_value": 4692.022,
+        "shap_value": 0.0828
+      },
+      {
+        "feature_value": 4310.232,
+        "shap_value": -0.0259
+      },
+      {
+        "feature_value": 4310.232,
+        "shap_value": 0.0539
+      },
+      {
+        "feature_value": 4310.232,
+        "shap_value": 0.0452
+      },
+      {
+        "feature_value": 4134.185,
+        "shap_value": -0.0126
+      },
+      {
+        "feature_value": 4310.232,
+        "shap_value": 0.0494
+      },
+      {
+        "feature_value": 4692.022,
+        "shap_value": 0.1125
+      },
+      {
+        "feature_value": 4692.022,
+        "shap_value": 0.1178
+      },
+      {
+        "feature_value": 4134.185,
+        "shap_value": 0.0482
+      },
+      {
+        "feature_value": 1407.218,
+        "shap_value": -0.0619
+      },
+      {
+        "feature_value": 1295.775,
+        "shap_value": -0.0632
+      },
+      {
+        "feature_value": 1252.734,
+        "shap_value": -0.0625
+      },
+      {
+        "feature_value": 1407.218,
+        "shap_value": -0.0673
+      },
+      {
+        "feature_value": 1252.734,
+        "shap_value": -0.0643
+      },
+      {
+        "feature_value": 1252.734,
+        "shap_value": -0.0674
+      },
+      {
+        "feature_value": 1295.775,
+        "shap_value": -0.0594
+      },
+      {
+        "feature_value": 1407.218,
+        "shap_value": -0.0614
+      },
+      {
+        "feature_value": 1252.734,
+        "shap_value": -0.0595
+      },
+      {
+        "feature_value": 1252.734,
+        "shap_value": -0.0642
+      },
+      {
+        "feature_value": 5842.118,
+        "shap_value": 0.113
+      },
+      {
+        "feature_value": 5119.687,
+        "shap_value": 0.1256
+      },
+      {
+        "feature_value": 5364.139,
+        "shap_value": 0.1133
+      },
+      {
+        "feature_value": 5364.139,
+        "shap_value": 0.1299
+      },
+      {
+        "feature_value": 5842.118,
+        "shap_value": 0.1172
+      },
+      {
+        "feature_value": 5842.118,
+        "shap_value": 0.1113
+      },
+      {
+        "feature_value": 5364.139,
+        "shap_value": 0.1307
+      },
+      {
+        "feature_value": 5842.118,
+        "shap_value": 0.1187
+      },
+      {
+        "feature_value": 5842.118,
+        "shap_value": 0.1183
+      },
+      {
+        "feature_value": 5364.139,
+        "shap_value": 0.1406
+      },
+      {
+        "feature_value": 3949.572,
+        "shap_value": 0.0043
+      },
+      {
+        "feature_value": 3609.098,
+        "shap_value": -0.0494
+      },
+      {
+        "feature_value": 3609.098,
+        "shap_value": -0.0515
+      },
+      {
+        "feature_value": 3609.098,
+        "shap_value": -0.048
+      },
+      {
+        "feature_value": 3949.572,
+        "shap_value": 0.0113
+      },
+      {
+        "feature_value": 3609.098,
+        "shap_value": -0.0575
+      },
+      {
+        "feature_value": 3949.572,
+        "shap_value": 0.016
+      },
+      {
+        "feature_value": 3609.098,
+        "shap_value": -0.0662
+      },
+      {
+        "feature_value": 3470.941,
+        "shap_value": -0.0866
+      },
+      {
+        "feature_value": 3949.572,
+        "shap_value": 0.0055
+      },
+      {
+        "feature_value": 1734.635,
+        "shap_value": -0.0579
+      },
+      {
+        "feature_value": 1597.006,
+        "shap_value": -0.0619
+      },
+      {
+        "feature_value": 1734.635,
+        "shap_value": -0.0573
+      },
+      {
+        "feature_value": 1597.006,
+        "shap_value": -0.0731
+      },
+      {
+        "feature_value": 1734.635,
+        "shap_value": -0.0677
+      },
+      {
+        "feature_value": 1734.635,
+        "shap_value": -0.0565
+      },
+      {
+        "feature_value": 1597.006,
+        "shap_value": -0.059
+      },
+      {
+        "feature_value": 1542.785,
+        "shap_value": -0.0606
+      },
+      {
+        "feature_value": 1734.635,
+        "shap_value": -0.0642
+      },
+      {
+        "feature_value": 1734.635,
+        "shap_value": -0.0592
+      },
+      {
+        "feature_value": 5257.016,
+        "shap_value": 0.1129
+      },
+      {
+        "feature_value": 5257.016,
+        "shap_value": 0.1155
+      },
+      {
+        "feature_value": 4836.225,
+        "shap_value": 0.1165
+      },
+      {
+        "feature_value": 4836.225,
+        "shap_value": 0.1228
+      },
+      {
+        "feature_value": 4836.225,
+        "shap_value": 0.1189
+      },
+      {
+        "feature_value": 5257.016,
+        "shap_value": 0.1194
+      },
+      {
+        "feature_value": 5257.016,
+        "shap_value": 0.0978
+      },
+      {
+        "feature_value": 4836.225,
+        "shap_value": 0.116
+      },
+      {
+        "feature_value": 4611.078,
+        "shap_value": 0.1115
+      },
+      {
+        "feature_value": 4611.078,
+        "shap_value": 0.0653
+      }
+    ]
+  },
+  "local_explanations": {
+    "IND-01": {
+      "site_id": "IND-01",
+      "site_name": "Pithampur Industrial Solar-Hybrid",
+      "month": "2025-12",
+      "facility_type": "Industrial Substation",
+      "region": "Indore Industrial",
+      "actual_category": "High",
+      "actual_energy_kwh": 4379.67,
+      "predicted_category": "High",
+      "class_probabilities": {
+        "High": 0.8453,
+        "Low": 0.0,
+        "Medium": 0.1547
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 548.18,
+        "equipment_utilization": 0.8101,
+        "production_volume": 1383.01,
+        "renewable_energy_contribution": 31.97,
+        "prev_month_site_avg_kwh": 4238.094822380106,
+        "prev_month_site_fuel_l": 47.45577708703375
+      },
+      "top_contributions": [
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": 0.1141,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.0733,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": 0.0626,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0331,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.0315,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": 0.031,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": 0.0243,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": 0.0215,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": 0.0209,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": 0.0208,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Pithampur Industrial Solar-Hybrid \u2014 Predicted High Energy Consumption",
+        "paragraphs": [
+          "Pithampur Industrial Solar-Hybrid has been classified as a high-energy-consumption site because its monthly operational hours and prior monthly electricity usage (operational hours: 548 hrs/mo, equipment utilization: 81.0%, prior baseline: 4,238 kWh) are above the levels observed in comparable facilities.",
+          "The model also considered facility production throughput, on-site renewable energy share (prior auxiliary fuel: 47.5 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Pithampur Industrial Solar-Hybrid has been classified as a high-energy-consumption site because its monthly operational hours and prior monthly electricity usage (operational hours: 548 hrs/mo, equipment utilization: 81.0%, prior baseline: 4,238 kWh) are above the levels observed in comparable facilities.\n\nThe model also considered facility production throughput, on-site renewable energy share (prior auxiliary fuel: 47.5 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-02": {
+      "site_id": "IND-02",
+      "site_name": "Sanwer Road Solar Park",
+      "month": "2025-12",
+      "facility_type": "Solar Park",
+      "region": "Indore Industrial",
+      "actual_category": "Low",
+      "actual_energy_kwh": 1085.48,
+      "predicted_category": "Low",
+      "class_probabilities": {
+        "High": 0.0,
+        "Low": 0.9958,
+        "Medium": 0.0042
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 302.51,
+        "equipment_utilization": 0.5767,
+        "production_volume": 1025.33,
+        "renewable_energy_contribution": 86.77,
+        "prev_month_site_avg_kwh": 1107.7832707283553,
+        "prev_month_site_fuel_l": 3.868424186898763
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": -0.0691,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.0619,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": -0.0592,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": -0.0553,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.0431,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0259,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": -0.0255,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": -0.023,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": -0.0143,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": -0.0095,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Sanwer Road Solar Park \u2014 Predicted Low Energy Consumption",
+        "paragraphs": [
+          "Sanwer Road Solar Park has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (86.8%) remain below intervention thresholds.",
+          "The model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 3.9 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Sanwer Road Solar Park has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (86.8%) remain below intervention thresholds.\n\nThe model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 3.9 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-03": {
+      "site_id": "IND-03",
+      "site_name": "Dewas Naka Wind-Solar Hub",
+      "month": "2025-10",
+      "facility_type": "Hybrid Microgrid",
+      "region": "Ujjain-Dewas Corridor",
+      "actual_category": "Low",
+      "actual_energy_kwh": 2006.23,
+      "predicted_category": "Low",
+      "class_probabilities": {
+        "High": 0.0001,
+        "Low": 0.8759,
+        "Medium": 0.1241
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 350.17,
+        "equipment_utilization": 0.6012,
+        "production_volume": 721.47,
+        "renewable_energy_contribution": 60.61,
+        "prev_month_site_avg_kwh": 2101.7940430300314,
+        "prev_month_site_fuel_l": 13.91991931869117
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": -0.0675,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.0581,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": -0.0564,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": -0.0536,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.0512,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0251,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": -0.0232,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": -0.0208,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": -0.013,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": -0.0114,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Dewas Naka Wind-Solar Hub \u2014 Predicted Low Energy Consumption",
+        "paragraphs": [
+          "Dewas Naka Wind-Solar Hub has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (60.6%) remain below intervention thresholds.",
+          "The model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 13.9 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Dewas Naka Wind-Solar Hub has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (60.6%) remain below intervention thresholds.\n\nThe model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 13.9 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-04": {
+      "site_id": "IND-04",
+      "site_name": "Vijay Nagar Smart Microgrid",
+      "month": "2025-11",
+      "facility_type": "Hybrid Microgrid",
+      "region": "Indore Urban",
+      "actual_category": "Low",
+      "actual_energy_kwh": 1816.04,
+      "predicted_category": "Low",
+      "class_probabilities": {
+        "High": 0.0,
+        "Low": 0.8067,
+        "Medium": 0.1933
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 433.45,
+        "equipment_utilization": 0.6682,
+        "production_volume": 638.31,
+        "renewable_energy_contribution": 47.17,
+        "prev_month_site_avg_kwh": 1942.104137177807,
+        "prev_month_site_fuel_l": 14.410646570554828
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": -0.0694,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.0641,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": -0.0605,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.055,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": -0.047,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": -0.0255,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0225,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "site_location_category",
+          "shap_value": -0.0138,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": -0.0113,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": -0.0087,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Vijay Nagar Smart Microgrid \u2014 Predicted Low Energy Consumption",
+        "paragraphs": [
+          "Vijay Nagar Smart Microgrid has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (47.2%) remain below intervention thresholds.",
+          "The model also considered facility production throughput, monthly operational hours (prior auxiliary fuel: 14.4 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Vijay Nagar Smart Microgrid has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (47.2%) remain below intervention thresholds.\n\nThe model also considered facility production throughput, monthly operational hours (prior auxiliary fuel: 14.4 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-05": {
+      "site_id": "IND-05",
+      "site_name": "Rau Industrial Substation",
+      "month": "2025-11",
+      "facility_type": "Industrial Substation",
+      "region": "Indore Industrial",
+      "actual_category": "High",
+      "actual_energy_kwh": 5621.3,
+      "predicted_category": "High",
+      "class_probabilities": {
+        "High": 0.9884,
+        "Low": 0.0,
+        "Medium": 0.0116
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 692.58,
+        "equipment_utilization": 0.7124,
+        "production_volume": 1366.48,
+        "renewable_energy_contribution": 26.3,
+        "prev_month_site_avg_kwh": 5775.56934691987,
+        "prev_month_site_fuel_l": 77.63142195460861
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": 0.123,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": 0.1185,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.107,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": 0.0723,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0403,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": 0.0372,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.0364,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": 0.026,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": 0.0246,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": 0.0215,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": true
+        }
+      ],
+      "plain_language": {
+        "headline": "Rau Industrial Substation \u2014 Predicted High Energy Consumption",
+        "paragraphs": [
+          "Rau Industrial Substation has been classified as a high-energy-consumption site because its auxiliary fuel consumption and prior monthly electricity usage (operational hours: 693 hrs/mo, equipment utilization: 71.2%, prior baseline: 5,776 kWh) are above the levels observed in comparable facilities.",
+          "The model also considered monthly operational hours, on-site renewable energy share (prior auxiliary fuel: 77.6 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Rau Industrial Substation has been classified as a high-energy-consumption site because its auxiliary fuel consumption and prior monthly electricity usage (operational hours: 693 hrs/mo, equipment utilization: 71.2%, prior baseline: 5,776 kWh) are above the levels observed in comparable facilities.\n\nThe model also considered monthly operational hours, on-site renewable energy share (prior auxiliary fuel: 77.6 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-06": {
+      "site_id": "IND-06",
+      "site_name": "Manglia Logistics Cold Storage",
+      "month": "2025-10",
+      "facility_type": "Cold Storage",
+      "region": "Indore Industrial",
+      "actual_category": "High",
+      "actual_energy_kwh": 5432.57,
+      "predicted_category": "High",
+      "class_probabilities": {
+        "High": 0.9697,
+        "Low": 0.0,
+        "Medium": 0.0303
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 548.76,
+        "equipment_utilization": 0.7759,
+        "production_volume": 1456.27,
+        "renewable_energy_contribution": 40.71,
+        "prev_month_site_avg_kwh": 4813.8156190905,
+        "prev_month_site_fuel_l": 61.202197208464646
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": 0.1198,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.1096,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": 0.0978,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": 0.0606,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": 0.057,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0289,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": 0.028,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": 0.0254,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": 0.0229,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.0223,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Manglia Logistics Cold Storage \u2014 Predicted High Energy Consumption",
+        "paragraphs": [
+          "Manglia Logistics Cold Storage has been classified as a high-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption (operational hours: 549 hrs/mo, equipment utilization: 77.6%, prior baseline: 4,814 kWh) are above the levels observed in comparable facilities.",
+          "The model also considered facility production throughput, monthly operational hours (prior auxiliary fuel: 61.2 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Manglia Logistics Cold Storage has been classified as a high-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption (operational hours: 549 hrs/mo, equipment utilization: 77.6%, prior baseline: 4,814 kWh) are above the levels observed in comparable facilities.\n\nThe model also considered facility production throughput, monthly operational hours (prior auxiliary fuel: 61.2 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-07": {
+      "site_id": "IND-07",
+      "site_name": "Betma Rural Solar Cluster",
+      "month": "2025-12",
+      "facility_type": "Solar Park",
+      "region": "Malwa Rural",
+      "actual_category": "Low",
+      "actual_energy_kwh": 1308.69,
+      "predicted_category": "Low",
+      "class_probabilities": {
+        "High": 0.0,
+        "Low": 0.9953,
+        "Medium": 0.0047
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 415.43,
+        "equipment_utilization": 0.725,
+        "production_volume": 1114.59,
+        "renewable_energy_contribution": 87.78,
+        "prev_month_site_avg_kwh": 1062.1209042787825,
+        "prev_month_site_fuel_l": 3.4697662108513456
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": -0.079,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.0683,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": -0.0645,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": -0.0467,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.033,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": -0.0278,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0256,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": -0.0249,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": -0.0098,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "month_num",
+          "shap_value": -0.007,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Betma Rural Solar Cluster \u2014 Predicted Low Energy Consumption",
+        "paragraphs": [
+          "Betma Rural Solar Cluster has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (87.8%) remain below intervention thresholds.",
+          "The model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 3.5 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Betma Rural Solar Cluster has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (87.8%) remain below intervention thresholds.\n\nThe model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 3.5 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-08": {
+      "site_id": "IND-08",
+      "site_name": "Mhow Cantonment Microgrid",
+      "month": "2025-11",
+      "facility_type": "Hybrid Microgrid",
+      "region": "Indore Urban",
+      "actual_category": "Medium",
+      "actual_energy_kwh": 2391.07,
+      "predicted_category": "Medium",
+      "class_probabilities": {
+        "High": 0.0,
+        "Low": 0.4297,
+        "Medium": 0.5703
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 397.4,
+        "equipment_utilization": 0.7498,
+        "production_volume": 1200.49,
+        "renewable_energy_contribution": 67.17,
+        "prev_month_site_avg_kwh": 2071.0845335144927,
+        "prev_month_site_fuel_l": 16.534877717391304
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": -0.0762,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.0654,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": -0.0636,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": -0.0471,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": -0.0262,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": -0.0253,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0253,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": -0.0236,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": -0.0138,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.0123,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Mhow Cantonment Microgrid \u2014 Predicted Medium Energy Consumption",
+        "paragraphs": [
+          "Mhow Cantonment Microgrid has been classified as a medium-energy-consumption site based on balanced prior monthly electricity usage and auxiliary fuel consumption (operational hours: 397 hrs/mo, renewable share: 67.2%).",
+          "The model also considered monthly operational hours, on-site renewable energy share (prior auxiliary fuel: 16.5 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Mhow Cantonment Microgrid has been classified as a medium-energy-consumption site based on balanced prior monthly electricity usage and auxiliary fuel consumption (operational hours: 397 hrs/mo, renewable share: 67.2%).\n\nThe model also considered monthly operational hours, on-site renewable energy share (prior auxiliary fuel: 16.5 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-09": {
+      "site_id": "IND-09",
+      "site_name": "Depalpur Agri-Solar Station",
+      "month": "2025-11",
+      "facility_type": "Agro-Processing",
+      "region": "Malwa Rural",
+      "actual_category": "High",
+      "actual_energy_kwh": 4634.97,
+      "predicted_category": "High",
+      "class_probabilities": {
+        "High": 0.9158,
+        "Low": 0.0,
+        "Medium": 0.0842
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 628.99,
+        "equipment_utilization": 0.7609,
+        "production_volume": 1189.27,
+        "renewable_energy_contribution": 27.22,
+        "prev_month_site_avg_kwh": 4966.447993482308,
+        "prev_month_site_fuel_l": 63.280963687150845
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": 0.1161,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": 0.1013,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": 0.1004,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.0995,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": 0.0578,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0426,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.0389,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "month_num",
+          "shap_value": -0.0297,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.0159,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": 0.0131,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Depalpur Agri-Solar Station \u2014 Predicted High Energy Consumption",
+        "paragraphs": [
+          "Depalpur Agri-Solar Station has been classified as a high-energy-consumption site because its prior monthly electricity usage and monthly operational hours (operational hours: 629 hrs/mo, equipment utilization: 76.1%, prior baseline: 4,966 kWh) are above the levels observed in comparable facilities.",
+          "The model also considered auxiliary fuel consumption (prior auxiliary fuel: 63.3 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Depalpur Agri-Solar Station has been classified as a high-energy-consumption site because its prior monthly electricity usage and monthly operational hours (operational hours: 629 hrs/mo, equipment utilization: 76.1%, prior baseline: 4,966 kWh) are above the levels observed in comparable facilities.\n\nThe model also considered auxiliary fuel consumption (prior auxiliary fuel: 63.3 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-10": {
+      "site_id": "IND-10",
+      "site_name": "Hatod Wind-Solar Feeder",
+      "month": "2025-12",
+      "facility_type": "Agro-Processing",
+      "region": "Malwa Rural",
+      "actual_category": "High",
+      "actual_energy_kwh": 4365.93,
+      "predicted_category": "High",
+      "class_probabilities": {
+        "High": 0.7616,
+        "Low": 0.0,
+        "Medium": 0.2384
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 571.12,
+        "equipment_utilization": 0.8287,
+        "production_volume": 1286.32,
+        "renewable_energy_contribution": 43.74,
+        "prev_month_site_avg_kwh": 4134.1849087591245,
+        "prev_month_site_fuel_l": 50.92733120437956
+      },
+      "top_contributions": [
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": 0.1527,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.07,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": 0.0358,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": 0.0337,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": 0.0298,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": 0.0222,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0211,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "month_num",
+          "shap_value": -0.0166,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.0144,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": 0.0141,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Hatod Wind-Solar Feeder \u2014 Predicted High Energy Consumption",
+        "paragraphs": [
+          "Hatod Wind-Solar Feeder has been classified as a high-energy-consumption site because its monthly operational hours and prior monthly electricity usage (operational hours: 571 hrs/mo, equipment utilization: 82.9%, prior baseline: 4,134 kWh) are above the levels observed in comparable facilities.",
+          "The model also considered equipment utilization rate (prior auxiliary fuel: 50.9 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Hatod Wind-Solar Feeder has been classified as a high-energy-consumption site because its monthly operational hours and prior monthly electricity usage (operational hours: 571 hrs/mo, equipment utilization: 82.9%, prior baseline: 4,134 kWh) are above the levels observed in comparable facilities.\n\nThe model also considered equipment utilization rate (prior auxiliary fuel: 50.9 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-11": {
+      "site_id": "IND-11",
+      "site_name": "Simrol Campus Microgrid",
+      "month": "2025-11",
+      "facility_type": "Solar Park",
+      "region": "Indore Urban",
+      "actual_category": "Low",
+      "actual_energy_kwh": 1400.98,
+      "predicted_category": "Low",
+      "class_probabilities": {
+        "High": 0.0,
+        "Low": 0.9983,
+        "Medium": 0.0017
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 308.46,
+        "equipment_utilization": 0.6113,
+        "production_volume": 839.86,
+        "renewable_energy_contribution": 92.39,
+        "prev_month_site_avg_kwh": 1407.2183942619158,
+        "prev_month_site_fuel_l": 6.216348912540491
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": -0.0619,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.0567,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": -0.054,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": -0.0508,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.046,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0235,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": -0.023,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": -0.0208,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": -0.0207,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": -0.0123,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Simrol Campus Microgrid \u2014 Predicted Low Energy Consumption",
+        "paragraphs": [
+          "Simrol Campus Microgrid has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (92.4%) remain below intervention thresholds.",
+          "The model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 6.2 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Simrol Campus Microgrid has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (92.4%) remain below intervention thresholds.\n\nThe model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 6.2 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-12": {
+      "site_id": "IND-12",
+      "site_name": "Kshipra Pumping & Cold Chain",
+      "month": "2025-11",
+      "facility_type": "Cold Storage",
+      "region": "Ujjain-Dewas Corridor",
+      "actual_category": "High",
+      "actual_energy_kwh": 5855.88,
+      "predicted_category": "High",
+      "class_probabilities": {
+        "High": 0.9944,
+        "Low": 0.0,
+        "Medium": 0.0056
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 585.04,
+        "equipment_utilization": 0.8823,
+        "production_volume": 1529.99,
+        "renewable_energy_contribution": 27.68,
+        "prev_month_site_avg_kwh": 5842.118195652174,
+        "prev_month_site_fuel_l": 86.24822608695652
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": 0.1198,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": 0.113,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.1012,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": 0.0634,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": 0.0429,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0397,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.0336,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "facility_type",
+          "shap_value": 0.0267,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": 0.0252,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": 0.0231,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": true
+        }
+      ],
+      "plain_language": {
+        "headline": "Kshipra Pumping & Cold Chain \u2014 Predicted High Energy Consumption",
+        "paragraphs": [
+          "Kshipra Pumping & Cold Chain has been classified as a high-energy-consumption site because its auxiliary fuel consumption and prior monthly electricity usage (operational hours: 585 hrs/mo, equipment utilization: 88.2%, prior baseline: 5,842 kWh) are above the levels observed in comparable facilities.",
+          "The model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 86.2 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Kshipra Pumping & Cold Chain has been classified as a high-energy-consumption site because its auxiliary fuel consumption and prior monthly electricity usage (operational hours: 585 hrs/mo, equipment utilization: 88.2%, prior baseline: 5,842 kWh) are above the levels observed in comparable facilities.\n\nThe model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 86.2 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-13": {
+      "site_id": "IND-13",
+      "site_name": "Chhatribagh Urban Feeder",
+      "month": "2025-11",
+      "facility_type": "Industrial Substation",
+      "region": "Indore Urban",
+      "actual_category": "Medium",
+      "actual_energy_kwh": 3319.32,
+      "predicted_category": "Medium",
+      "class_probabilities": {
+        "High": 0.2461,
+        "Low": 0.0,
+        "Medium": 0.7539
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 464.09,
+        "equipment_utilization": 0.8521,
+        "production_volume": 1027.96,
+        "renewable_energy_contribution": 29.97,
+        "prev_month_site_avg_kwh": 3949.5719385026737,
+        "prev_month_site_fuel_l": 39.59084224598931
+      },
+      "top_contributions": [
+        {
+          "feature": "production_volume",
+          "shap_value": -0.1296,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0404,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": -0.0396,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.0373,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0315,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "site_location_category",
+          "shap_value": -0.0311,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.0283,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": 0.0263,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.014,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "month_num",
+          "shap_value": -0.0136,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Chhatribagh Urban Feeder \u2014 Predicted Medium Energy Consumption",
+        "paragraphs": [
+          "Chhatribagh Urban Feeder has been classified as a medium-energy-consumption site based on balanced facility production throughput and monthly operational hours (operational hours: 464 hrs/mo, renewable share: 30.0%).",
+          "The model also considered prior monthly electricity usage, on-site renewable energy share (prior auxiliary fuel: 39.6 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Chhatribagh Urban Feeder has been classified as a medium-energy-consumption site based on balanced facility production throughput and monthly operational hours (operational hours: 464 hrs/mo, renewable share: 30.0%).\n\nThe model also considered prior monthly electricity usage, on-site renewable energy share (prior auxiliary fuel: 39.6 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-14": {
+      "site_id": "IND-14",
+      "site_name": "Palasia Commercial Energy Node",
+      "month": "2025-11",
+      "facility_type": "Hybrid Microgrid",
+      "region": "Indore Urban",
+      "actual_category": "Low",
+      "actual_energy_kwh": 1266.14,
+      "predicted_category": "Low",
+      "class_probabilities": {
+        "High": 0.0,
+        "Low": 0.9912,
+        "Medium": 0.0088
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 288.4,
+        "equipment_utilization": 0.5397,
+        "production_volume": 683.13,
+        "renewable_energy_contribution": 57.48,
+        "prev_month_site_avg_kwh": 1734.635092802173,
+        "prev_month_site_fuel_l": 12.00727025803531
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": -0.0579,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": -0.0524,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": -0.05,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": -0.0477,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "production_volume",
+          "shap_value": -0.0446,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "operational_hours",
+          "shap_value": -0.0221,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": -0.0213,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": -0.0201,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": -0.0182,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": -0.0129,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Palasia Commercial Energy Node \u2014 Predicted Low Energy Consumption",
+        "paragraphs": [
+          "Palasia Commercial Energy Node has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (57.5%) remain below intervention thresholds.",
+          "The model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 12.0 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Palasia Commercial Energy Node has been classified as a low-energy-consumption site because its prior monthly electricity usage and auxiliary fuel consumption and high renewable energy share (57.5%) remain below intervention thresholds.\n\nThe model also considered monthly operational hours, facility production throughput (prior auxiliary fuel: 12.0 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    },
+    "IND-15": {
+      "site_id": "IND-15",
+      "site_name": "Ujjain Road Agro-Processing",
+      "month": "2025-11",
+      "facility_type": "Agro-Processing",
+      "region": "Ujjain-Dewas Corridor",
+      "actual_category": "High",
+      "actual_energy_kwh": 4890.53,
+      "predicted_category": "High",
+      "class_probabilities": {
+        "High": 0.9444,
+        "Low": 0.0,
+        "Medium": 0.0556
+      },
+      "base_value": 0.3848,
+      "operational_snapshot": {
+        "operational_hours": 532.54,
+        "equipment_utilization": 0.899,
+        "production_volume": 1262.02,
+        "renewable_energy_contribution": 22.13,
+        "prev_month_site_avg_kwh": 5257.015670840787,
+        "prev_month_site_fuel_l": 71.0432602862254
+      },
+      "top_contributions": [
+        {
+          "feature": "prev_month_site_fuel_l",
+          "shap_value": 0.1161,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_avg_kwh",
+          "shap_value": 0.1129,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "prev_month_site_elec_kwh",
+          "shap_value": 0.1005,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "utilization_hours_index",
+          "shap_value": 0.0844,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "non_renewable_share",
+          "shap_value": 0.0387,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "renewable_energy_contribution",
+          "shap_value": 0.037,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "equipment_utilization",
+          "shap_value": 0.03,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "month_num",
+          "shap_value": -0.0275,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        },
+        {
+          "feature": "region",
+          "shap_value": 0.0259,
+          "direction": "increases_high_risk",
+          "is_sensitive_or_proxy": true
+        },
+        {
+          "feature": "water_per_unit_prod",
+          "shap_value": -0.0251,
+          "direction": "decreases_high_risk",
+          "is_sensitive_or_proxy": false
+        }
+      ],
+      "plain_language": {
+        "headline": "Ujjain Road Agro-Processing \u2014 Predicted High Energy Consumption",
+        "paragraphs": [
+          "Ujjain Road Agro-Processing has been classified as a high-energy-consumption site because its auxiliary fuel consumption and prior monthly electricity usage (operational hours: 533 hrs/mo, equipment utilization: 89.9%, prior baseline: 5,257 kWh) are above the levels observed in comparable facilities.",
+          "The model also considered monthly operational hours, on-site renewable energy share (prior auxiliary fuel: 71.0 L).",
+          "Your demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.",
+          "This prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+        ],
+        "full_text": "Ujjain Road Agro-Processing has been classified as a high-energy-consumption site because its auxiliary fuel consumption and prior monthly electricity usage (operational hours: 533 hrs/mo, equipment utilization: 89.9%, prior baseline: 5,257 kWh) are above the levels observed in comparable facilities.\n\nThe model also considered monthly operational hours, on-site renewable energy share (prior auxiliary fuel: 71.0 L).\n\nYour demographic information (gender, age group, region, or preferred language) should not determine your energy-efficiency classification.\n\nThis prediction is an analytical recommendation, not a final decision. A human reviewer should verify the underlying meter and fuel records before taking action."
+      }
+    }
+  },
+  "proxy_investigation": {
+    "cramers_v_associations": [
+      {
+        "sensitive_attribute": "gender",
+        "correlated_feature": "site_location_category",
+        "cramers_v": 0.0,
+        "proxy_strength": "Low"
+      },
+      {
+        "sensitive_attribute": "gender",
+        "correlated_feature": "facility_type",
+        "cramers_v": 0.0,
+        "proxy_strength": "Low"
+      },
+      {
+        "sensitive_attribute": "gender",
+        "correlated_feature": "consumption_category",
+        "cramers_v": 0.0022,
+        "proxy_strength": "Low"
+      },
+      {
+        "sensitive_attribute": "age_group",
+        "correlated_feature": "site_location_category",
+        "cramers_v": 0.0,
+        "proxy_strength": "Low"
+      },
+      {
+        "sensitive_attribute": "age_group",
+        "correlated_feature": "facility_type",
+        "cramers_v": 0.0,
+        "proxy_strength": "Low"
+      },
+      {
+        "sensitive_attribute": "age_group",
+        "correlated_feature": "consumption_category",
+        "cramers_v": 0.0,
+        "proxy_strength": "Low"
+      },
+      {
+        "sensitive_attribute": "region",
+        "correlated_feature": "site_location_category",
+        "cramers_v": 0.7425,
+        "proxy_strength": "High"
+      },
+      {
+        "sensitive_attribute": "region",
+        "correlated_feature": "facility_type",
+        "cramers_v": 0.5882,
+        "proxy_strength": "High"
+      },
+      {
+        "sensitive_attribute": "region",
+        "correlated_feature": "consumption_category",
+        "cramers_v": 0.3806,
+        "proxy_strength": "High"
+      },
+      {
+        "sensitive_attribute": "preferred_language",
+        "correlated_feature": "site_location_category",
+        "cramers_v": 0.2375,
+        "proxy_strength": "Moderate"
+      },
+      {
+        "sensitive_attribute": "preferred_language",
+        "correlated_feature": "facility_type",
+        "cramers_v": 0.1691,
+        "proxy_strength": "Moderate"
+      },
+      {
+        "sensitive_attribute": "preferred_language",
+        "correlated_feature": "consumption_category",
+        "cramers_v": 0.1212,
+        "proxy_strength": "Low"
+      },
+      {
+        "sensitive_attribute": "preferred_language",
+        "correlated_feature": "region",
+        "cramers_v": 0.2821,
+        "proxy_strength": "Moderate"
+      }
+    ],
+    "ablation_comparison": [
+      {
+        "variant": "With All Features (Baseline)",
+        "feature_count": 20,
+        "test_accuracy": 0.8885,
+        "test_f1_weighted": 0.8825,
+        "region_selection_rate_gap": 0.6146,
+        "language_selection_rate_gap": 0.2412
+      },
+      {
+        "variant": "Without Sensitive Attributes",
+        "feature_count": 16,
+        "test_accuracy": 0.8904,
+        "test_f1_weighted": 0.8845,
+        "region_selection_rate_gap": 0.6074,
+        "language_selection_rate_gap": 0.2408
+      },
+      {
+        "variant": "Without Sensitive & Proxy Attributes",
+        "feature_count": 15,
+        "test_accuracy": 0.8854,
+        "test_f1_weighted": 0.8785,
+        "region_selection_rate_gap": 0.5858,
+        "language_selection_rate_gap": 0.2349
+      }
+    ],
+    "key_finding": "Removing sensitive attributes alone does NOT eliminate demographic or regional disparity because proxy attributes (site_location_category and facility_type geographic clustering) retain strong statistical correlation with region and preferred_language."
+  },
+  "plot_files": {
+    "global_bar": "C:\\Users\\ramin\\Desktop\\Renewable Energy Consumption Prediction\\outputs\\artifacts\\shap_global_importance.png",
+    "summary_beeswarm": "C:\\Users\\ramin\\Desktop\\Renewable Energy Consumption Prediction\\outputs\\artifacts\\shap_summary_beeswarm.png",
+    "local_waterfall_ind05": "C:\\Users\\ramin\\Desktop\\Renewable Energy Consumption Prediction\\outputs\\artifacts\\shap_local_waterfall_ind05.png"
+  }
+}

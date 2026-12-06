@@ -1,0 +1,238 @@
+{
+  "pii_scan_summary": {
+    "presidio_engine_active": false,
+    "presidio_library_installed": true,
+    "presidio_entities_detected": 0,
+    "custom_regex_fallback_active": true,
+    "findings_by_entity_type": {
+      "IN_PHONE": 400,
+      "EMAIL_ADDRESS": 400,
+      "OPERATOR_NAME_TAG": 400
+    },
+    "sample_redactions": [
+      {
+        "original_masked_preview": "Verified by Neha Chouhan (neha.chouhan...",
+        "detected_entities": [
+          "EMAIL_ADDRESS",
+          "IN_PHONE",
+          "OPERATOR_NAME_TAG"
+        ],
+        "anonymized_output": "<OPERATOR_NAME_TAG> (<EMAIL_ADDRESS>, <IN_PHONE>)"
+      },
+      {
+        "original_masked_preview": "Verified by Rohan Joshi (rohan.joshi@m...",
+        "detected_entities": [
+          "EMAIL_ADDRESS",
+          "IN_PHONE",
+          "OPERATOR_NAME_TAG"
+        ],
+        "anonymized_output": "<OPERATOR_NAME_TAG> (<EMAIL_ADDRESS>, <IN_PHONE>)"
+      },
+      {
+        "original_masked_preview": "Verified by Priya Patidar (priya.patid...",
+        "detected_entities": [
+          "EMAIL_ADDRESS",
+          "IN_PHONE",
+          "OPERATOR_NAME_TAG"
+        ],
+        "anonymized_output": "<OPERATOR_NAME_TAG> (<EMAIL_ADDRESS>, <IN_PHONE>)"
+      },
+      {
+        "original_masked_preview": "Verified by Aarav Sharma (aarav.sharma...",
+        "detected_entities": [
+          "EMAIL_ADDRESS",
+          "IN_PHONE",
+          "OPERATOR_NAME_TAG"
+        ],
+        "anonymized_output": "<OPERATOR_NAME_TAG> (<EMAIL_ADDRESS>, <IN_PHONE>)"
+      },
+      {
+        "original_masked_preview": "Verified by Neha Chouhan (neha.chouhan...",
+        "detected_entities": [
+          "EMAIL_ADDRESS",
+          "IN_PHONE",
+          "OPERATOR_NAME_TAG"
+        ],
+        "anonymized_output": "<OPERATOR_NAME_TAG> (<EMAIL_ADDRESS>, <IN_PHONE>)"
+      },
+      {
+        "original_masked_preview": "Verified by Kavita Verma (kavita.verma...",
+        "detected_entities": [
+          "EMAIL_ADDRESS",
+          "IN_PHONE",
+          "OPERATOR_NAME_TAG"
+        ],
+        "anonymized_output": "<OPERATOR_NAME_TAG> (<EMAIL_ADDRESS>, <IN_PHONE>)"
+      }
+    ]
+  },
+  "k_anonymity": {
+    "quasi_identifiers": [
+      "site_id",
+      "gender",
+      "age_group",
+      "preferred_language"
+    ],
+    "total_equivalence_classes": 894,
+    "min_k": 1,
+    "median_k": 147,
+    "classes_below_k5": 38,
+    "classes_below_k10": 71,
+    "sample_small_classes": [
+      {
+        "site_id": "IND-01",
+        "gender": "Non-Binary",
+        "age_group": "46-60",
+        "preferred_language": "Bundeli",
+        "record_count": 7
+      },
+      {
+        "site_id": "IND-01",
+        "gender": "Non-Binary",
+        "age_group": "60+",
+        "preferred_language": "Bundeli",
+        "record_count": 1
+      },
+      {
+        "site_id": "IND-02",
+        "gender": "Non-Binary",
+        "age_group": "18-30",
+        "preferred_language": "Bundeli",
+        "record_count": 9
+      },
+      {
+        "site_id": "IND-02",
+        "gender": "Non-Binary",
+        "age_group": "46-60",
+        "preferred_language": "Bundeli",
+        "record_count": 7
+      },
+      {
+        "site_id": "IND-02",
+        "gender": "Non-Binary",
+        "age_group": "60+",
+        "preferred_language": "Malwi",
+        "record_count": 4
+      },
+      {
+        "site_id": "IND-02",
+        "gender": "Non-Binary",
+        "age_group": "60+",
+        "preferred_language": "Marathi",
+        "record_count": 5
+      },
+      {
+        "site_id": "IND-03",
+        "gender": "Non-Binary",
+        "age_group": "46-60",
+        "preferred_language": "Marathi",
+        "record_count": 9
+      },
+      {
+        "site_id": "IND-03",
+        "gender": "Non-Binary",
+        "age_group": "60+",
+        "preferred_language": "Bundeli",
+        "record_count": 4
+      }
+    ]
+  },
+  "inference_attack_surface": {
+    "train_test_accuracy_gap": 0.0519,
+    "membership_inference_risk": "Moderate",
+    "model_inversion_risk": "Low (tree ensemble over aggregated operational metrics; sensitive columns excluded in mitigated model)"
+  },
+  "regulatory_alignment_notes": {
+    "applicable_framework": "Digital Personal Data Protection Act (DPDPA), 2023 (India) \u2014 governance alignment review",
+    "distinction": "Telemetry of industrial machinery is non-personal data; however, operator names, phone numbers, emails, and shift-linked demographic tags constitute personal data under DPDPA principles requiring data minimization, purpose limitation, security safeguards, and retention limits. This audit documents technical controls and does not constitute formal legal certification."
+  },
+  "privacy_risk_count": 5,
+  "privacy_risks": [
+    {
+      "id": "PRIV-01",
+      "domain": "Personally Identifiable Information (PII)",
+      "risk_level": "Medium",
+      "finding": "Raw operator logs contained synthetic operator names, emails, and +91 phone strings across 10,090 records.",
+      "control": "Presidio + custom Indian PII regex scanner strips names, emails, phone numbers, PAN, and Aadhaar prior to parquet persistence and model training.",
+      "status": "Mitigated in Pipeline"
+    },
+    {
+      "id": "PRIV-02",
+      "domain": "Sensitive Demographic Information",
+      "risk_level": "High",
+      "finding": "Dataset includes operator/supervisor gender, age_group, region, and preferred_language which are unnecessary for physical energy consumption estimation.",
+      "control": "Exclude sensitive attributes from production inference features (data minimization); retain strictly in isolated fairness-audit table with RBAC.",
+      "status": "Action Required for Deployment"
+    },
+    {
+      "id": "PRIV-03",
+      "domain": "Re-identification Risk (Quasi-Identifiers)",
+      "risk_level": "Medium",
+      "finding": "Minimum equivalence-class size k=1 (median k=147) across (site_id, gender, age_group, preferred_language); 71 quasi-identifier combinations have k < 10.",
+      "control": "Suppress or generalize rare combinations (e.g., Non-Binary + 60+ + minority language at single site) and aggregate demographic audit reports to regional/quarterly level.",
+      "status": "Partial Control"
+    },
+    {
+      "id": "PRIV-04",
+      "domain": "Membership Inference & Model Inversion",
+      "risk_level": "Medium",
+      "finding": "Train-test accuracy generalization gap is 0.0519; low memorization limits membership inference, while model outputs site-level probabilities rather than individual records.",
+      "control": "Limit prediction API outputs to rounded category labels + coarse confidence bands for site_viewer role; prohibit exposing raw training feature vectors.",
+      "status": "Controlled"
+    },
+    {
+      "id": "PRIV-05",
+      "domain": "Purpose Limitation, Retention & Access Control",
+      "risk_level": "Medium",
+      "finding": "Without enforced RBAC and retention schedules, energy telemetry could be repurposed for individual shift-supervisor performance profiling.",
+      "control": "Enforce 5-role RBAC via X-User-Role access control, log all audit queries to SQLite access_audit_logs, and set 24-month operational telemetry retention with 90-day PII log purge.",
+      "status": "Implemented in API"
+    }
+  ],
+  "rbac_roles": {
+    "auditor": {
+      "name": "Responsible AI Auditor",
+      "permissions": [
+        "read_all",
+        "run_audit",
+        "run_red_team",
+        "export_reports",
+        "view_pii_masked"
+      ]
+    },
+    "ml_engineer": {
+      "name": "ML Engineering Lead",
+      "permissions": [
+        "read_all",
+        "train_model",
+        "run_mitigation",
+        "export_reports"
+      ]
+    },
+    "dpo": {
+      "name": "Data Protection Officer",
+      "permissions": [
+        "read_all",
+        "view_privacy",
+        "export_reports",
+        "update_risk_register"
+      ]
+    },
+    "compliance": {
+      "name": "Compliance Manager",
+      "permissions": [
+        "read_all",
+        "view_brsr",
+        "export_reports",
+        "update_risk_register"
+      ]
+    },
+    "site_viewer": {
+      "name": "Site Operations Viewer",
+      "permissions": [
+        "read_overview",
+        "read_plain_language"
+      ]
+    }
+  }
+}
