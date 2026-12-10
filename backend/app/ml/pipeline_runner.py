@@ -35,6 +35,7 @@ from app.governance.report_generator import (
     generate_dataset_metadata,
     generate_two_page_audit_pdf,
 )
+from app.governance.docx_report_generator import generate_detailed_word_report
 from app.governance.risk_register import build_risk_register
 from app.ml.data_generator import generate_synthetic_dataset
 from app.ml.explainability import run_explainability_and_proxy_audit
@@ -173,6 +174,7 @@ def run_full_audit_pipeline(
         "thresholds": prep_report["thresholds"],
     }
     (ARTIFACTS_DIR / "audit_overview.json").write_text(json.dumps(overview, indent=2), encoding="utf-8")
+    generate_detailed_word_report()
 
     # Persist into SQLite
     db = SessionLocal()

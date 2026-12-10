@@ -316,6 +316,7 @@ def get_model_card(user=Depends(require_permission("read_all", "/api/model-card"
 @router.get("/reports/list")
 def list_deliverables(user=Depends(require_permission("read_all", "/api/reports/list"))):
     deliverables = [
+        {"name": "Responsible_AI_Audit_Project_Report.docx", "title": "Comprehensive Project Report with Charts & Tables (Word DOCX)", "category": "Executive Report", "path": OUTPUTS_DIR / "Responsible_AI_Audit_Project_Report.docx"},
         {"name": "audit_summary.pdf", "title": "Two-Page Executive Responsible AI Audit Summary (PDF)", "category": "Executive Report", "path": OUTPUTS_DIR / "audit_summary.pdf"},
         {"name": "model_card.md", "title": "Model Card (Markdown)", "category": "Documentation", "path": OUTPUTS_DIR / "model_card.md"},
         {"name": "model_card.pdf", "title": "Model Card (PDF Export)", "category": "Documentation", "path": ARTIFACTS_DIR / "model_card.pdf"},
@@ -348,6 +349,7 @@ def download_deliverable(
     user=Depends(require_permission("read_overview", "/api/reports/download/{filename}")),
 ):
     allowed_map = {
+        "Responsible_AI_Audit_Project_Report.docx": OUTPUTS_DIR / "Responsible_AI_Audit_Project_Report.docx",
         "audit_summary.pdf": OUTPUTS_DIR / "audit_summary.pdf",
         "model_card.md": OUTPUTS_DIR / "model_card.md",
         "model_card.pdf": ARTIFACTS_DIR / "model_card.pdf",

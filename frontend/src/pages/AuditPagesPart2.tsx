@@ -89,36 +89,36 @@ export function FairnessAuditPage({ fairness }: { fairness: any }) {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Group Selection Rate vs. True Positive Rate (TPR)</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={attrData.groups}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis dataKey="group" tick={{ fontSize: 10 }} />
                 <YAxis domain={[0, 1]} tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="selection_rate" name="Selection Rate" fill="#0f213d" />
-                <Bar dataKey="tpr" name="TPR (Recall)" fill="#137373" />
-                <Bar dataKey="fpr" name="FPR" fill="#d97706" />
+                <Bar dataKey="selection_rate" name="Selection Rate" fill="#173229" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="tpr" name="TPR (Recall)" fill="#059669" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="fpr" name="FPR" fill="#d97706" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
         </div>
 
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Calibration Curves by Group (Predicted vs Observed)</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis type="number" dataKey="predicted_prob" domain={[0, 1]} name="Predicted Prob" tick={{ fontSize: 11 }} />
                 <YAxis type="number" domain={[0, 1]} name="Observed Rate" tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
                 {calEntries.slice(0, 5).map(([grp, pts], i) => {
-                  const palette = ['#0f213d', '#137373', '#d97706', '#2563eb', '#dc2626'];
+                  const palette = ['#047857', '#d97706', '#4f46e5', '#0f766e', '#e11d48'];
                   return (
                     <Line
                       key={grp}
@@ -126,7 +126,7 @@ export function FairnessAuditPage({ fairness }: { fairness: any }) {
                       dataKey="observed_rate"
                       name={grp}
                       stroke={palette[i % palette.length]}
-                      strokeWidth={2}
+                      strokeWidth={2.5}
                       dot={{ r: 3 }}
                     />
                   );
@@ -238,9 +238,9 @@ export function ExplainableAIPage({
         action={
           <button
             onClick={() => onNavigate('understand')}
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-xs font-medium"
+            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold shadow-sm transition-colors"
           >
-            <Sparkles className="w-4 h-4" />
+            <Sparkles className="w-4 h-4 text-amber-300" />
             Open Plain-Language Decision Explorer
           </button>
         }
@@ -251,33 +251,33 @@ export function ExplainableAIPage({
       </Callout>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Global SHAP Feature Importance (High-Consumption Class)</h3>
           <div className="h-72">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={xai.global_feature_importance.slice(0, 12)} layout="vertical" margin={{ left: 30, right: 20 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis type="number" tick={{ fontSize: 11 }} />
                 <YAxis dataKey="base_feature" type="category" width={160} tick={{ fontSize: 10 }} />
                 <Tooltip />
-                <Bar dataKey="mean_abs_shap" name="Mean |SHAP|">
+                <Bar dataKey="mean_abs_shap" name="Mean |SHAP|" radius={[0, 5, 5, 0]}>
                   {xai.global_feature_importance.slice(0, 12).map((entry: any, idx: number) => (
-                    <Cell key={idx} fill={entry.is_sensitive_or_proxy ? '#c2410c' : '#0f213d'} />
+                    <Cell key={idx} fill={entry.is_sensitive_or_proxy ? '#d97706' : '#047857'} />
                   ))}
                 </Bar>
               </BarChart>
             </ResponsiveContainer>
           </div>
-          <div className="text-[11px] text-slate-500 mt-2">Navy = Operational features | Orange = Sensitive / Proxy attributes</div>
+          <div className="text-[11px] text-stone-500 mt-2">Emerald = Operational features | Solar Amber = Sensitive / Proxy attributes</div>
         </div>
 
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <div className="flex items-center justify-between mb-3">
             <h3 className="text-sm font-semibold text-navy-900">SHAP Dependence Plot</h3>
             <select
               value={depFeature}
               onChange={(e) => setDepFeature(e.target.value)}
-              className="text-xs border border-slate-300 rounded px-2 py-1"
+              className="text-xs border border-stone-300 rounded-md px-2 py-1"
             >
               {depKeys.map((k) => <option key={k} value={k}>{k}</option>)}
             </select>
@@ -285,11 +285,11 @@ export function ExplainableAIPage({
           <div className="h-72">
             <ResponsiveContainer width="100%" height="100%">
               <ScatterChart>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis type="number" dataKey="feature_value" name={depFeature} tick={{ fontSize: 11 }} />
                 <YAxis type="number" dataKey="shap_value" name="SHAP Value" tick={{ fontSize: 11 }} />
                 <Tooltip cursor={{ strokeDasharray: '3 3' }} />
-                <Scatter data={depPoints} fill="#137373" fillOpacity={0.65} />
+                <Scatter data={depPoints} fill="#059669" fillOpacity={0.7} />
               </ScatterChart>
             </ResponsiveContainer>
           </div>
@@ -510,18 +510,18 @@ export function BiasMitigationPage({ mitigation }: { mitigation: any }) {
         <MetricCard label="Mitigated F1 Score" value={rec.mitigated_f1.toFixed(4)} subtext="Same temporal test set" tone="teal" />
       </div>
 
-      <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+      <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
         <h3 className="text-sm font-semibold text-navy-900 mb-3">Largest Fairness Gap: Baseline vs. Mitigated Strategies</h3>
         <div className="h-64">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={chartData}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
               <XAxis dataKey="name" tick={{ fontSize: 11 }} />
               <YAxis tick={{ fontSize: 11 }} />
               <Tooltip />
               <Legend />
-              <Bar dataKey="BaselineGap" name="Baseline Largest Gap" fill="#94a3b8" />
-              <Bar dataKey="MitigatedGap" name="Post-Mitigation Largest Gap" fill="#137373" />
+              <Bar dataKey="BaselineGap" name="Baseline Largest Gap" fill="#9ca3af" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="MitigatedGap" name="Post-Mitigation Largest Gap" fill="#059669" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>

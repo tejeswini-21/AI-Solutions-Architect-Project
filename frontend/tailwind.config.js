@@ -7,18 +7,26 @@ export default {
   theme: {
     extend: {
       colors: {
+        // Rebranded Deep Forest Obsidian (replaces legacy navy tokens cleanly)
         navy: {
-          950: '#0a1628',
-          900: '#0f213d',
-          800: '#163159',
-          700: '#1e4276',
-          600: '#275696',
+          950: '#0b1612',
+          900: '#10221c',
+          800: '#173229',
+          700: '#1f4539',
+          600: '#295b4b',
         },
+        // Rebranded CleanTech Emerald & Solar Accent (replaces legacy muted teal)
         teal: {
-          700: '#0f5c5c',
-          600: '#137373',
-          500: '#188f8f',
-          50: '#effafa',
+          700: '#047857',
+          600: '#059669',
+          500: '#10b981',
+          300: '#6ee7b7',
+          50: '#ecfdf5',
+        },
+        solar: {
+          600: '#d97706',
+          500: '#f59e0b',
+          50: '#fffbeb',
         }
       }
     },

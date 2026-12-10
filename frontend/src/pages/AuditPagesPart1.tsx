@@ -27,15 +27,15 @@ export function OverviewPage({
   return (
     <div className="space-y-6">
       <SectionHeader
-        title="Responsible AI Audit Overview"
-        subtitle="Malwa GreenGrid Energy Pvt. Ltd. — Indore, Madhya Pradesh, India (Synthetic Operational Audit)"
+        title="VeritasGrid Executive Audit Overview"
+        subtitle="Audited Entity: Malwa GreenGrid Energy Pvt. Ltd. — Indore, Madhya Pradesh, India"
         badge={overview.overall_audit_status}
         action={
           <button
             onClick={() => onNavigate('understand')}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-600 hover:bg-teal-700 text-white text-sm font-medium shadow-sm transition-colors"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold shadow-sm transition-colors"
           >
-            <Sparkles className="w-4 h-4" />
+            <Sparkles className="w-4 h-4 text-amber-300" />
             Understand Your AI Decision
           </button>
         }
@@ -116,22 +116,22 @@ export function OverviewPage({
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-4">Audit Pillar Readiness Benchmarks (%)</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={summaryBars} margin={{ top: 10, right: 20, left: 0, bottom: 5 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis dataKey="metric" tick={{ fontSize: 12 }} />
                 <YAxis domain={[0, 100]} tick={{ fontSize: 12 }} />
                 <Tooltip />
-                <Bar dataKey="value" fill="#137373" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="value" fill="#059669" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
         </div>
 
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-4">Recent Audit Run Ledger (SQLite)</h3>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
@@ -189,34 +189,34 @@ export function DatasetAuditPage({ dataset }: { dataset: any }) {
       </Callout>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Monthly Mean Energy Consumption (kWh) & High-Tier Rate (%)</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={dataset.monthly_summary}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis dataKey="month_iso" tick={{ fontSize: 11 }} />
                 <YAxis yAxisId="left" tick={{ fontSize: 11 }} />
                 <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Line yAxisId="left" type="monotone" dataKey="avg_energy_kwh" name="Avg Energy (kWh)" stroke="#0f213d" strokeWidth={2} />
-                <Line yAxisId="right" type="monotone" dataKey="high_rate_pct" name="High-Tier Rate (%)" stroke="#137373" strokeWidth={2} />
+                <Line yAxisId="left" type="monotone" dataKey="avg_energy_kwh" name="Avg Energy (kWh)" stroke="#047857" strokeWidth={2.5} dot={{ r: 3 }} />
+                <Line yAxisId="right" type="monotone" dataKey="high_rate_pct" name="High-Tier Rate (%)" stroke="#d97706" strokeWidth={2.5} dot={{ r: 3 }} />
               </LineChart>
             </ResponsiveContainer>
           </div>
         </div>
 
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Site-Wise Mean Energy (kWh) Across 15 Indore Facilities</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={dataset.site_summary}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis dataKey="site_id" tick={{ fontSize: 11 }} />
                 <YAxis tick={{ fontSize: 11 }} />
                 <Tooltip />
-                <Bar dataKey="avg_energy_kwh" name="Mean kWh" fill="#163159" radius={[3, 3, 0, 0]} />
+                <Bar dataKey="avg_energy_kwh" name="Mean kWh" fill="#047857" radius={[5, 5, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -307,22 +307,22 @@ export function DataQualityPage({ dataset }: { dataset: any }) {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Remediated Data-Quality Defects (Record Counts)</h3>
           <div className="h-72">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={defects} layout="vertical" margin={{ left: 30, right: 20 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis type="number" tick={{ fontSize: 11 }} />
                 <YAxis dataKey="issue" type="category" width={150} tick={{ fontSize: 11 }} />
                 <Tooltip />
-                <Bar dataKey="count" fill="#0f213d" radius={[0, 4, 4, 0]} />
+                <Bar dataKey="count" fill="#173229" radius={[0, 6, 6, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
         </div>
 
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Automated Validation Gates</h3>
           <div className="space-y-2.5">
             {Object.entries(prep.validation_checks).map(([k, ok]: [string, any]) => (
@@ -504,25 +504,25 @@ export function ModelPerformancePage({ perf }: { perf: any }) {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Classifier Test Comparison (%)</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={chartData}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                 <XAxis dataKey="name" tick={{ fontSize: 11 }} />
                 <YAxis domain={[50, 100]} tick={{ fontSize: 11 }} />
                 <Tooltip />
                 <Legend />
-                <Bar dataKey="Accuracy" fill="#0f213d" />
-                <Bar dataKey="F1" fill="#137373" />
-                <Bar dataKey="ROC_AUC" name="ROC-AUC" fill="#3b82f6" />
+                <Bar dataKey="Accuracy" fill="#173229" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="F1" fill="#059669" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="ROC_AUC" name="ROC-AUC" fill="#d97706" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
         </div>
 
-        <div className="bg-white rounded-lg border border-slate-200 p-5 shadow-sm">
+        <div className="bg-white rounded-xl border border-stone-200/90 p-5 shadow-[0_1px_3px_rgba(11,22,18,0.05)]">
           <h3 className="text-sm font-semibold text-navy-900 mb-3">Baseline Random Forest Confusion Matrix (Test Split)</h3>
           <div className="overflow-x-auto mt-4">
             <table className="w-full text-center text-xs border border-slate-200">
